@@ -1,0 +1,57 @@
+name: Yo'l belgisi posti
+
+on:
+  schedule:
+    # Toshkent vaqti = UTC+5. 03:05 UTC = 08:05, 15:05 UTC = 20:05.
+    - cron: "5 3,15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Sinov: Telegramga yubormasdan faqat matnni ko'rsatish"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot-data
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Postni tayyorlash va yuborish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SIGN_CHAT_ID: ${{ vars.SIGN_CHAT_ID }}
+          SIGN_THREAD_ID: ${{ vars.SIGN_THREAD_ID }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python bot/yol_belgisi.py
+
+      - name: Jadval holatini saqlash
+        if: ${{ always() && inputs.dry_run != true }}
+        run: |
+          git config user.name "telegram-bot"
+          git config user.email "telegram-bot@users.noreply.github.com"
+          git add data/yol_belgilari.csv
+          if git diff --cached --quiet; then
+            echo "O'zgarish yo'q."
+            exit 0
+          fi
+          git commit -m "Belgi holati yangilandi"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          echo "Jadvalni saqlab bo'lmadi!" >&2
+          exit 1
