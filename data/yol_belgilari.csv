@@ -1,0 +1,262 @@
+﻿id,raqam,nomi,guruh,jarima,holat
+1,1.1,Shlagbaumli temir yo'l kesishmasi,Ogohlantiruvchi,,yuborildi
+2,1.2,Shlagbaumsiz temir yo'l kesishmasi,Ogohlantiruvchi,,yuborildi
+3,1.3,"Diqqat ""UZP""",Ogohlantiruvchi,,yuborildi
+4,1.3.1,Bir izli temir yo'l,Ogohlantiruvchi,,yuborildi
+5,1.3.2,Ko'p izli temir yo'l,Ogohlantiruvchi,,yuborildi
+6,1.4.1,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+7,1.4.2,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+8,1.4.3,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+9,1.4.4,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+10,1.4.5,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+11,1.4.6,Temir yo'l kesishmasining yaqinligi haqida ogohlantirish,Ogohlantiruvchi,,yuborildi
+12,1.5,Tramvay yo'li bilan kesishuv,Ogohlantiruvchi,,yuborildi
+13,1.6,Teng ahamiyatli yo'llar kesishuvi,Ogohlantiruvchi,,kutilmoqda
+14,1.7,Aylanma harakatlanish bilan kesishuv,Ogohlantiruvchi,,kutilmoqda
+15,1.8,Svetofor tartibga soladi,Ogohlantiruvchi,,kutilmoqda
+16,1.9,Ko'tarma ko'prik,Ogohlantiruvchi,,kutilmoqda
+17,1.10,Sohilga chiqish,Ogohlantiruvchi,,kutilmoqda
+18,1.11.1,Xavfli burilish,Ogohlantiruvchi,,kutilmoqda
+19,1.11.2,Xavfli burilish,Ogohlantiruvchi,,kutilmoqda
+20,1.12.1,Xavfli burilishlar,Ogohlantiruvchi,,kutilmoqda
+21,1.12.2,Xavfli burilishlar,Ogohlantiruvchi,,kutilmoqda
+22,1.13,Tik nishablik,Ogohlantiruvchi,,kutilmoqda
+23,1.14,Tik balandlik,Ogohlantiruvchi,,kutilmoqda
+24,1.15,Sirpanchiq yo'l,Ogohlantiruvchi,,kutilmoqda
+25,1.16,Notekis yo'l,Ogohlantiruvchi,,kutilmoqda
+26,1.17,Tosh otilish xavfi,Ogohlantiruvchi,,kutilmoqda
+27,1.18.1,Yo'lning torayishi,Ogohlantiruvchi,,kutilmoqda
+28,1.18.2,Yo'lning torayishi,Ogohlantiruvchi,,kutilmoqda
+29,1.18.3,Yo'lning torayishi,Ogohlantiruvchi,,kutilmoqda
+30,1.19,Ikki tomonlama harakatlanish,Ogohlantiruvchi,,kutilmoqda
+31,1.20,Piyodalar o'tish joyi,Ogohlantiruvchi,,kutilmoqda
+32,1.21,Bolalar,Ogohlantiruvchi,,kutilmoqda
+33,1.22,Velosiped yo'lkasi bilan kesishuv,Ogohlantiruvchi,,kutilmoqda
+34,1.23,Ta'mirlash ishlari,Ogohlantiruvchi,,kutilmoqda
+35,1.24,Mol haydab o'tish,Ogohlantiruvchi,,kutilmoqda
+36,1.25,Yovvoyi hayvonlar,Ogohlantiruvchi,,kutilmoqda
+37,1.26,Toshlar tushishi,Ogohlantiruvchi,,kutilmoqda
+38,1.27,Yonlama shamol,Ogohlantiruvchi,,kutilmoqda
+39,1.28,Pastlab uchuvchi samolyotlar,Ogohlantiruvchi,,kutilmoqda
+40,1.29,Tonnel,Ogohlantiruvchi,,kutilmoqda
+41,1.30,Boshqa xavf-xatar,Ogohlantiruvchi,,kutilmoqda
+42,1.31,Sun'iy yo'l notekisliklari,Ogohlantiruvchi,,kutilmoqda
+43,1.31.1,Burilishning yo'nalishi,Ogohlantiruvchi,,kutilmoqda
+44,1.31.2,Burilishning yo'nalishi,Ogohlantiruvchi,,kutilmoqda
+45,1.31.3,Burilishning yo'nalishi,Ogohlantiruvchi,,kutilmoqda
+46,1.32,Tirbandlik,Ogohlantiruvchi,,kutilmoqda
+47,2.1,Asosiy yo'l,Ustunlik,,kutilmoqda
+48,2.2,Asosiy yo'lning oxiri,Ustunlik,,kutilmoqda
+49,2.3.1,Ikkinchi darajali yo'l bilan kesishuv,Ustunlik,,kutilmoqda
+50,2.3.2,Ikkinchi darajali yo'l bilan tutashuv o'ngdan,Ustunlik,,kutilmoqda
+51,2.3.3,Ikkinchi darajali yo'l bilan tutashuv chapdan,Ustunlik,,kutilmoqda
+52,2.4,Yo'l bering,Ustunlik,,kutilmoqda
+53,2.5,To'xtamasdan harakatlanish taqiqlangan (STOP),Ustunlik,,kutilmoqda
+54,2.6,Ro'para harakatlanishning ustunligi,Ustunlik,,kutilmoqda
+55,2.7,Ro'paradagi harakatlanishga nisbatan imtiyoz,Ustunlik,,kutilmoqda
+56,3.1,Kirish taqiqlangan,Taqiqlovchi,,kutilmoqda
+57,3.2,Harakatlanish taqiqlangan,Taqiqlovchi,,kutilmoqda
+58,3.3,Mexanik transport vositalarining harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+59,3.4,Yuk avtomobillarining harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+60,3.5,Mototsikllar harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+61,3.6,Traktorlar harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+62,3.7,Tirkama bilan harakatlanish taqiqlangan,Taqiqlovchi,,kutilmoqda
+63,3.8,Ot-arava harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+64,3.9,Velosipedda harakatlanish taqiqlangan,Taqiqlovchi,,kutilmoqda
+65,3.10,Piyodalarning harakatlanishi taqiqlangan,Taqiqlovchi,,kutilmoqda
+66,3.11,Vazn cheklangan,Taqiqlovchi,,kutilmoqda
+67,3.12,O'qqa tushadigan og'irlik cheklangan,Taqiqlovchi,,kutilmoqda
+68,3.13,Cheklangan balandlik,Taqiqlovchi,,kutilmoqda
+69,3.14,Cheklangan kenglik,Taqiqlovchi,,kutilmoqda
+70,3.15,Cheklangan uzunlik,Taqiqlovchi,,kutilmoqda
+71,3.16,Eng kam oraliq,Taqiqlovchi,,kutilmoqda
+72,3.17.1,Bojxona,Taqiqlovchi,,kutilmoqda
+73,3.17.2,Xavf-xatar,Taqiqlovchi,,kutilmoqda
+74,3.18.1,O'ngga burilish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+75,3.18.2,Chapga burilish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+76,3.19,Qayrilish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+77,3.20,Quvib o'tish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+78,3.21,Quvib o'tish taqiqlangan hududning oxiri,Taqiqlovchi,,kutilmoqda
+79,3.22,Yuk avtomobillarida quvib o'tish taqiqlangan,Taqiqlovchi,,kutilmoqda
+80,3.23,Yuk avtomobillarida quvib o'tish taqiqlangan hududning oxiri,Taqiqlovchi,,kutilmoqda
+81,3.24,Yuqori tezlik cheklangan,Taqiqlovchi,,kutilmoqda
+82,3.25,Yuqori tezlik cheklangan hududning oxiri,Taqiqlovchi,,kutilmoqda
+83,3.26,Tovush moslamalaridan foydalanish taqiqlangan,Taqiqlovchi,,kutilmoqda
+84,3.27,To'xtash taqiqlangan,Taqiqlovchi,,kutilmoqda
+85,3.28,To'xtab turish taqiqlangan,Taqiqlovchi,,kutilmoqda
+86,3.29,Oyning toq kunlarida to'xtab turish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+87,3.30,Oyning juft kunlarida to'xtab turish taqiqlanadi,Taqiqlovchi,,kutilmoqda
+88,3.31,Barcha cheklovlarning oxiri,Taqiqlovchi,,kutilmoqda
+89,3.32,Xavfli yuklarga ega transport vositalarining harakati taqiqlangan,Taqiqlovchi,,kutilmoqda
+90,3.33,Portlovchi va yonuvchan yuklarga ega transport vositalarining harakati taqiqlangan,Taqiqlovchi,,kutilmoqda
+91,4.1.1,Harakatlanish to'g'riga,Buyuruvchi,,kutilmoqda
+92,4.1.2,Harakatlanish o'ngga,Buyuruvchi,,kutilmoqda
+93,4.1.3,Harakatlanish chapga,Buyuruvchi,,kutilmoqda
+94,4.1.4,Harakatlanish to'g'riga yoki o'ngga,Buyuruvchi,,kutilmoqda
+95,4.1.5,Harakatlanish to'g'riga yoki chapga,Buyuruvchi,,kutilmoqda
+96,4.1.6,Harakatlanish o'ngga yoki chapga,Buyuruvchi,,kutilmoqda
+97,4.2.1,To'siqni o'ngdan chetlab o'tish,Buyuruvchi,,kutilmoqda
+98,4.2.2,To'siqni chapdan chetlab o'tish,Buyuruvchi,,kutilmoqda
+99,4.2.3,To'siqni o'ngdan yoki chapdan chetlab o'tish,Buyuruvchi,,kutilmoqda
+100,4.3,Aylanma harakatlanish,Buyuruvchi,,kutilmoqda
+101,4.4,Yengil avtomobillar harakatlanadi,Buyuruvchi,,kutilmoqda
+102,4.5,Velosiped yo'lkasi,Buyuruvchi,,kutilmoqda
+103,4.6,Piyodalar yo'lkasi,Buyuruvchi,,kutilmoqda
+104,4.6.1,Piyoda va velosipedlar birgalikda harakatlanish yo'li,Buyuruvchi,,kutilmoqda
+105,4.6.2,Piyoda va velosipedlar birgalikda harakatlanish yo'lining oxiri,Buyuruvchi,,kutilmoqda
+106,4.6.3,Ajratilgan piyoda va velosiped harakatlanish yo'li,Buyuruvchi,,kutilmoqda
+107,4.6.4,Ajratilgan piyoda va velosiped harakatlanish yo'lining oxiri,Buyuruvchi,,kutilmoqda
+108,4.6.5,Ajratilgan piyoda va velosiped harakatlanish yo'li,Buyuruvchi,,kutilmoqda
+109,4.6.6,Ajratilgan piyoda va velosiped harakatlanish yo'lining oxiri,Buyuruvchi,,kutilmoqda
+110,4.7,Eng kam tezlik,Buyuruvchi,,kutilmoqda
+111,4.8,Eng kam tezlik belgilangan yo'lning oxiri,Buyuruvchi,,kutilmoqda
+112,4.9.1,Transport vositalarining xavfli yuklar bilan harakatlanish yo'nalishi (chapga),Buyuruvchi,,kutilmoqda
+113,4.9.2,Transport vositalarining xavfli yuklar bilan harakatlanish yo'nalishi (to'g'riga),Buyuruvchi,,kutilmoqda
+114,4.9.3,Transport vositalarining xavfli yuklar bilan harakatlanish yo'nalishi (o'ngga),Buyuruvchi,,kutilmoqda
+115,4.10,Otda yurish yo'li,Buyuruvchi,,kutilmoqda
+116,5.1,Avtomagistral,Axborot-ishora,,kutilmoqda
+117,5.2,Avtomagistralning oxiri,Axborot-ishora,,kutilmoqda
+118,5.3,Avtomobillar uchun mo'ljallangan yo'l,Axborot-ishora,,kutilmoqda
+119,5.4,Avtomobillar uchun mo'ljallangan yo'lning oxiri,Axborot-ishora,,kutilmoqda
+120,5.5,Bir tomonlama harakatlanish yo'li,Axborot-ishora,,kutilmoqda
+121,5.6,Bir tomonlama harakatlanish yo'lining oxiri,Axborot-ishora,,kutilmoqda
+122,5.7.1,Bir tomonlama harakatlanish yo'liga chiqish (o'ngga),Axborot-ishora,,kutilmoqda
+123,5.7.2,Bir tomonlama harakatlanish yo'liga chiqish (chapga),Axborot-ishora,,kutilmoqda
+124,5.8.1,Bo'laklar bo'yicha harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+125,5.8.2,Bo'lak bo'yicha harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+126,5.8.3,Bo'lakning boshlanishi,Axborot-ishora,,kutilmoqda
+127,5.8.4,Bo'lakning boshlanishi,Axborot-ishora,,kutilmoqda
+128,5.8.5,Bo'lak oxiri,Axborot-ishora,,kutilmoqda
+129,5.8.7,Bo'laklar bo'yicha harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+130,5.8.8,Bo'laklar bo'yicha harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+131,5.8.9,Bo'laklar soni,Axborot-ishora,,kutilmoqda
+132,5.9,Belgilangan yo'nalishli transport vositalari uchun bo'lak,Axborot-ishora,,kutilmoqda
+133,5.10.1,Belgilangan yo'nalishli transport vositalari uchun yo'l,Axborot-ishora,,kutilmoqda
+134,5.10.2,Belgilangan yo'nalishli transport vositalari uchun yo'l,Axborot-ishora,,kutilmoqda
+135,5.10.3,Belgilangan yo'nalishli transport vositalari uchun yo'l,Axborot-ishora,,kutilmoqda
+136,5.10.4,Belgilangan yo'nalishli transport vositalari uchun yo'lning oxiri,Axborot-ishora,,kutilmoqda
+137,5.11.1,Qayirilish joyi,Axborot-ishora,,kutilmoqda
+138,5.11.2,Qayirilish oralig'i,Axborot-ishora,,kutilmoqda
+139,5.12,Avtobus va trolleybus to'xtash joyi,Axborot-ishora,,kutilmoqda
+140,5.13,Tramvay to'xtash joyi,Axborot-ishora,,kutilmoqda
+141,5.14,Taksi to'xtab turish joyi,Axborot-ishora,,kutilmoqda
+142,5.15,To'xtab turish joyi,Axborot-ishora,,kutilmoqda
+143,5.16.1,Piyodalar o'tish joyi,Axborot-ishora,,kutilmoqda
+144,5.16.2,Piyodalar o'tish joyi,Axborot-ishora,,kutilmoqda
+145,5.17.1,Piyodalarning yer ostidan o'tish joyi,Axborot-ishora,,kutilmoqda
+146,5.17.2,Piyodalarning yer ostidan o'tish joyi,Axborot-ishora,,kutilmoqda
+147,5.17.3,Piyodalarning yer ustidan o'tish joyi,Axborot-ishora,,kutilmoqda
+148,5.17.4,Piyodalarning yer ustidan o'tish joyi,Axborot-ishora,,kutilmoqda
+149,5.18,Tavsiya etilgan tezlik,Axborot-ishora,,kutilmoqda
+150,5.19.1,"Oxiri berk yo'l, ko'cha",Axborot-ishora,,kutilmoqda
+151,5.19.2,"Oxiri berk yo'l, ko'cha",Axborot-ishora,,kutilmoqda
+152,5.19.3,"Oxiri berk yo'l, ko'cha",Axborot-ishora,,kutilmoqda
+153,5.20.1,Yo'nalishlarning dastlabki ko'rsatkichi,Axborot-ishora,,kutilmoqda
+154,5.20.2,Yo'nalishlarning dastlabki ko'rsatkichi,Axborot-ishora,,kutilmoqda
+155,5.20.3,Harakatlanish tasviri,Axborot-ishora,,kutilmoqda
+156,5.21.1,Yo'nalish ko'rsatkichi,Axborot-ishora,,kutilmoqda
+157,5.21.2,Yo'nalishlar ko'rsatkichi,Axborot-ishora,,kutilmoqda
+158,5.22,Aholi yashaydigan joyning boshlanishi,Axborot-ishora,,kutilmoqda
+159,5.23,Aholi yashaydigan joyning oxiri,Axborot-ishora,,kutilmoqda
+160,5.24,Aholi yashaydigan joyning boshlanishi,Axborot-ishora,,kutilmoqda
+161,5.25,Aholi yashaydigan joyning oxiri,Axborot-ishora,,kutilmoqda
+162,5.26,Manzil nomi,Axborot-ishora,,kutilmoqda
+163,5.27,Masofalar ko'rsatkichi,Axborot-ishora,,kutilmoqda
+164,5.28,Kilometr belgisi,Axborot-ishora,,kutilmoqda
+165,5.29.1,Yo'l raqami,Axborot-ishora,,kutilmoqda
+166,5.29.2,Yo'l raqami,Axborot-ishora,,kutilmoqda
+167,5.30.1,Yuk avtomobillari uchun harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+168,5.30.2,Yuk avtomobillari uchun harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+169,5.30.3,Yuk avtomobillari uchun harakatlanish yo'nalishi,Axborot-ishora,,kutilmoqda
+170,5.31,Aylanib o'tish tasviri,Axborot-ishora,,kutilmoqda
+171,5.32.1,Chetlab o'tish yo'nalishi,Axborot-ishora,,kutilmoqda
+172,5.32.2,Chetlab o'tish yo'nalishi,Axborot-ishora,,kutilmoqda
+173,5.32.3,Chetlab o'tish yo'nalishi,Axborot-ishora,,kutilmoqda
+174,5.33,To'xtash,Axborot-ishora,,kutilmoqda
+175,5.34.1,Boshqa qatnov qismiga qayta tizilishning ko'rsatkichi,Axborot-ishora,,kutilmoqda
+176,5.34.2,Boshqa qatnov qismiga qayta tizilishning ko'rsatkichi,Axborot-ishora,,kutilmoqda
+177,5.35,Reversiv harakatlanish,Axborot-ishora,,kutilmoqda
+178,5.36,Reversiv harakatlanish oxiri,Axborot-ishora,,kutilmoqda
+179,5.37,Reversiv harakatlanish yo'liga chiqish,Axborot-ishora,,kutilmoqda
+180,5.38,Turar-joy dahasi,Axborot-ishora,,kutilmoqda
+181,5.39,Turar-joy dahasining oxiri,Axborot-ishora,,kutilmoqda
+182,5.40,Falokatli holatlar uchun kirish yo'li,Axborot-ishora,,kutilmoqda
+183,5.41,Surat va video,Axborot-ishora,,kutilmoqda
+184,5.42,Qizil rangda o'ng tomonga burilish,Axborot-ishora,,kutilmoqda
+185,5.43,Radar,Axborot-ishora,,kutilmoqda
+186,5.44,Velosipedlar uchun harakatlanish bo'lagi,Axborot-ishora,,kutilmoqda
+187,5.45,Velosipedlar uchun harakatlanish bo'lagining oxiri,Axborot-ishora,,kutilmoqda
+188,6.1,Tibbiy yordam ko'rsatish joyi,Servis,,kutilmoqda
+189,6.2,Shifoxona,Servis,,kutilmoqda
+190,6.3,Yonilg'i shaxobchasi,Servis,,kutilmoqda
+191,6.4,Texnik xizmat ko'rsatish joyi,Servis,,kutilmoqda
+192,6.5,Transport vositalarini yuvish joyi,Servis,,kutilmoqda
+193,6.6,Telefon,Servis,,kutilmoqda
+194,6.7,Oshxona,Servis,,kutilmoqda
+195,6.8,Ichimlik suvi,Servis,,kutilmoqda
+196,6.9,Mehmonxona,Servis,,kutilmoqda
+197,6.10,Kemping,Servis,,kutilmoqda
+198,6.11,Dam olish joyi,Servis,,kutilmoqda
+199,6.12,Yo'l patrul xizmati maskani,Servis,,kutilmoqda
+200,6.13,Xalqaro avtomobillarni tashish nazorat punkti,Servis,,kutilmoqda
+201,6.14,Xojatxona,Servis,,kutilmoqda
+202,6.15,Axlat quti,Servis,,kutilmoqda
+203,6.16,Basseyn yoki sohil bo'yi,Servis,,kutilmoqda
+204,6.17,Polisiya,Servis,,kutilmoqda
+205,7.1.1,Manzilgacha bo'lgan masofa,Qo'shimcha axborot,,kutilmoqda
+206,7.1.2,Manzilgacha bo'lgan masofa,Qo'shimcha axborot,,kutilmoqda
+207,7.1.3,Manzilgacha bo'lgan masofa,Qo'shimcha axborot,,kutilmoqda
+208,7.1.4,Manzilgacha bo'lgan masofa,Qo'shimcha axborot,,kutilmoqda
+209,7.2.1,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+210,7.2.2,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+211,7.2.3,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+212,7.2.4,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+213,7.2.5,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+214,7.2.6,Ta'sir oralig'i,Qo'shimcha axborot,,kutilmoqda
+215,7.3.1,Ta'sir yo'nalishlari,Qo'shimcha axborot,,kutilmoqda
+216,7.3.2,Ta'sir yo'nalishlari,Qo'shimcha axborot,,kutilmoqda
+217,7.3.3,Ta'sir yo'nalishlari,Qo'shimcha axborot,,kutilmoqda
+218,7.4.1,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+219,7.4.2,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+220,7.4.3,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+221,7.4.4,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+222,7.4.5,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+223,7.4.6,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+224,7.4.7,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+225,7.4.8,Transport vositasining turi,Qo'shimcha axborot,,kutilmoqda
+226,7.5.1,"Shanba, yakshanba va bayram kunlari",Qo'shimcha axborot,,kutilmoqda
+227,7.5.2,Ish kunlari,Qo'shimcha axborot,,kutilmoqda
+228,7.5.3,Hafta kunlari,Qo'shimcha axborot,,kutilmoqda
+229,7.5.4,Amal qilish vaqti,Qo'shimcha axborot,,kutilmoqda
+230,7.5.5,Amal qilish vaqti,Qo'shimcha axborot,,kutilmoqda
+231,7.5.6,Amal qilish vaqti,Qo'shimcha axborot,,kutilmoqda
+232,7.5.7,Amal qilish vaqti,Qo'shimcha axborot,,kutilmoqda
+233,7.6.1,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+234,7.6.2,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+235,7.6.3,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+236,7.6.4,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+237,7.6.5,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+238,7.6.6,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+239,7.6.7,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+240,7.6.8,Transport vositasini to'xtab turish joyiga qo'yish usuli,Qo'shimcha axborot,,kutilmoqda
+241,7.7,Yurgizgichni ishlatmasdan to'xtab turish joyi,Qo'shimcha axborot,,kutilmoqda
+242,7.8,Pullik xizmat ko'rsatish joyi,Qo'shimcha axborot,,kutilmoqda
+243,7.9,To'xtab turish muddati cheklangan,Qo'shimcha axborot,,kutilmoqda
+244,7.10,Avtomobillarni ko'prikdan o'tkazish joyi,Qo'shimcha axborot,,kutilmoqda
+245,7.11,To'la vazni cheklangan,Qo'shimcha axborot,,kutilmoqda
+246,7.12,Xavfli yo'l yoqasi,Qo'shimcha axborot,,kutilmoqda
+247,7.13,Asosiy yo'lning yo'nalishi,Qo'shimcha axborot,,kutilmoqda
+248,7.14,Harakatlanish bo'lagi,Qo'shimcha axborot,,kutilmoqda
+249,7.15,Ko'zi ojiz piyodalar,Qo'shimcha axborot,,kutilmoqda
+250,7.16,Nam qoplama,Qo'shimcha axborot,,kutilmoqda
+251,7.17,Nogironlar,Qo'shimcha axborot,,kutilmoqda
+252,7.18,Nogironlar mustasno,Qo'shimcha axborot,,kutilmoqda
+253,7.19,Chorrahadagi kamera,Qo'shimcha axborot,,kutilmoqda
+254,7.20,Xavfli yuk,Qo'shimcha axborot,,kutilmoqda
+255,7.21,Evakuator ishlamoqda,Qo'shimcha axborot,,kutilmoqda
+256,7.21.1,Marshrutli transport vositasi turi,Qo'shimcha axborot,,kutilmoqda
+257,7.21.2,Marshrutli transport vositasi turi,Qo'shimcha axborot,,kutilmoqda
+258,7.21.3,Marshrutli transport vositasi turi,Qo'shimcha axborot,,kutilmoqda
+259,7.22.1,To'siq,Boshqa,,kutilmoqda
+260,7.22.2,To'siq,Boshqa,,kutilmoqda
+261,7.22.3,To'siq,Boshqa,,kutilmoqda
