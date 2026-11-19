@@ -23,13 +23,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Vaqtni tekshirish (tunda yubormaslik)
+        id: vaqt
+        run: |
+          soat=$(TZ=Asia/Tashkent date +%H)
+          soat=$((10#$soat))
+          echo "Toshkent vaqti bilan hozir soat: $soat"
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$soat" -lt 7 ] || [ "$soat" -ge 22 ]; }; then
+            echo "Tunda post yuborilmaydi, keyingi ishga tushishda yuboriladi."
+            echo "ruxsat=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "ruxsat=1" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.vaqt.outputs.ruxsat == '1'
 
       - uses: actions/setup-python@v5
+        if: steps.vaqt.outputs.ruxsat == '1'
         with:
           python-version: "3.12"
 
       - name: Postni tayyorlash va yuborish
+        if: steps.vaqt.outputs.ruxsat == '1'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -39,7 +55,7 @@ jobs:
         run: python bot/yol_belgisi.py
 
       - name: Jadval holatini saqlash
-        if: ${{ always() && inputs.dry_run != true }}
+        if: ${{ always() && inputs.dry_run != true && steps.vaqt.outputs.ruxsat == '1' }}
         run: |
           git config user.name "telegram-bot"
           git config user.email "telegram-bot@users.noreply.github.com"
