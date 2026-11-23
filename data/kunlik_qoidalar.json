@@ -1,0 +1,893 @@
+[
+ {
+  "id": 26,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "1",
+  "matn": "Avvalboshida yangi kelgan ishchilar barcha QOIDAlar bilan tanishib chiqishlari lozim!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 27,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "",
+  "matn": "Har qanday shogird 10 kundan 2 oygacha sinov muddatida bo'ladi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 28,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "2",
+  "matn": "Kompaniyaning qadriyatlariga qarshi harakat qilmasliklari, ularni xurmat qilishlari va amal qilishlari SHART!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 29,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "3",
+  "matn": "Birinchi navbatda barcha mijozlarni xurmat qilishlari, ular bilan xurmat bilan munosabatda bo'lishlari, qo'pollik qilmasdan ohista gapirib tushuntirishlari, agarda tushunmovchiliklar yuzaga kelsa, unga javob berishga kuchlari yetmasa, bo'lim boshliqlariga murojaat qilishlari lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 30,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "4",
+  "matn": "Yangi/sinovdagi xodimlar qabul qilingan lavozim vazifalari, unga belgilangan ish haqi miqdori, kelib-ketish vaqtlari, huquq va majburiyatlari va shu kabi ma'lumotlarni ishga kirishlaridan oldin to'liq xabardor bo'lgan bo'lishlari lozim!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 31,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "5",
+  "matn": "Yetarlicha muddati o'tmagan yoki sinovdan o'tmagan xodimlar ish haqidan hisobidan avans so'rashlari mumkin emas!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 32,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "6",
+  "matn": "Shogird qo'lidan ish kelib, biror ishni zimmasiga olmaguncha (sinov muddati tugamaguncha) maosh berilmaydi, lekin bonuslar berilishi mumkin.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 33,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "7",
+  "matn": "Yangi/sinovdagi xodimlar sinov muddati tugagunga qadar kompaniya hisobidan tushlik qilishlari va tadbirlarida qatnashishlari mumkin! Boshqa barcha harajat va chiqimlar xodimlarning o'z hisoblari tomonidan amalga oshiriladi!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 34,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "8",
+  "matn": "Barcha xodimlar, o'zlariga tegishli buyruq va barcha nizomlardan xabardor bo'lishlari kerak. Buyruq va Nizomlarni bilmaslik, jarima yoki jazolardan ozod qilmaydi. Har bir xatolik uchun QOIDAlarda belgilangan summa bo'yicha jarima qo'llaniladi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 35,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "9",
+  "matn": "Xodimlar o'rtasida o'zaro kelishmovchilik yoki janjallar yuzaga kelsa, bundan bo'lim boshlig'i yoki rahbarni o'z vaqtida xabardor qilishi shart. Janjalni yanada avj olib, o'zicha hal qilishga haqqi yo'q. Agar o'zi kelib janjalni oldini olib xabar bersa, agarda aybi bo'lgan bo'lsa ham jarima miqdori 50% ga kamaytiriladi. Agarda janjalni yanada avj olishiga sababchi bo'lib, rahbarlarga ma'lum bo'lgandan keyin kelsa, jazoni qat'iy bo'ladi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 36,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "10",
+  "matn": "Kompaniyaga tegishli barcha moddiy va nomoddiy mulklarini avaylab asrashlari, imidjini va obro'sini saqlashlari, unga qarshi harakatlar va yomon gaplarni gapirmasliklari (xatto ishdan ketganlaridan so'ng ham!!!) SHART!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 37,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "11",
+  "matn": "Yangi xodimlar ust-boshlari doimo ozoda bo'lishi, soch-soqoli tartibga keltirilgan bo'lishi, ish joylarining tozaligi va kompaniyaning talablariga mos ust-boshda bo'lishlari SHART!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 38,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "12",
+  "matn": "Mijozlar bilan muomalada (telefonda, telegrammda va yuzma-yuz) tortishish, mijoz fikriga e'tiroz bildirish, ustidan kulish, mijoz qo'pol gapirgan taqdirda ham mijozga qo'pol javob qaytarish, xodimlar o'zaro mijozlarning yaxshi va yomon taraflarini muhokama qilishlari qat'iyan TAQIQLANADI!!!",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 39,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "13",
+  "matn": "Har qanday holatda, belgilangan vaqtda ishga 10 daqiqadan ortiq kechga qolishlari mumkin emas. 1 oy ichida yoki sinov muddati davomida 3 marta ishga kelish va ketish qoidalarini buzsa, jarima qo'llaniladi yoki sinovdan o'tmagan hisoblanadi. Ogohlantirishsiz (garchi sababli bo'lsa ham) ishga kelmaslik jarima solinishiga sabab bo'ladi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 40,
+  "bolim": "Yangi va sinov muddatidagi xodimlar qoidalari",
+  "raqam": "14",
+  "matn": "Shogrid uchun ham barcha QOIDAlar to'liq amal qiladi. Agar QOIDAlar buzilsa, jarima sifatida xo'jalik va tozalash ishlariga ustozi tomonidan yo'naltiriladi. Agar yo'naltirilmasa, ustoziga jarima qo'llaniladi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 42,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "1",
+  "matn": "Har aloqa operatori kun boshida o'ziga berilgan shu kungi topshiriq va rejalarni bilish lozim. Rejalar o'ziga tegishli stol ustida bo'lishi va bajarilgan ko'rsatgichlarni belgilab borishi kerak.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 43,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "2",
+  "matn": "Xodimlar ertalab ishga kelganlarida ish vaqtining birinchi soatida 2-3 daqiqagacha sotuv bo'yicha spetakl qilib tajriba almashishlari shart!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 44,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "3",
+  "matn": "Aloqa operatorlari kompaniyaning CRM bazasiga murojaat qilgan mijozlar haqidagi barcha ma'lumotlarni to'liq va aniq kiritishlari SHART. Noto'g'ri va noaniq ma'lumotlarni kiritishlari yoki zaruriy ma'lumotlarni kiritmasliklari mumkin emas!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 45,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "4",
+  "matn": "Aloqa operatorlari kompaniyaning CRM dasturiga faqat o'zlariga tegishli login va parollardan foydalanib kirishlari SHART. Aks xolda jarima belgilanadi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 46,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "5",
+  "matn": "Alova operatorlari har bir mijoz bilan gaplashgandan keyin eng kamida mijoz qo'ng'iroq qilmasa roppa-rosa 1 oydan so'ng qayta qo'ng'iroq qilish kerak.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 47,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "6",
+  "matn": "Chiqish qo'ng'iroqlarini amalga oshirgan operatorlar qo'ng'iroq natijasi “sovuq” bo'lgan bo'lsa CRM bazasiga ushbu mijozga yana qachon qo'ng'iroq qilish kerakligini sanasi va mazmunini yozib qo'yishlari lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 48,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "7",
+  "matn": "Har bir xodim uyali aloqa apparatidan foydalanganda suhbatni yozib oluvchi ilovadan foydalanishlari shart. Yozib olingan suhbatlarni o'z boshimchalik bilan o'chirib tashlash ta'qiqlanadi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 49,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "8",
+  "matn": "CRM bazasidagi ma'lumotlarni o'chirib yuborish, o'zgartish va arxivga olish ta'qiqlanadi. Bunday holat aniqlansa jarima belgilanadi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 50,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "9",
+  "matn": "CRM bazasida keyingi qadam bo'yicha mijozga qo'ng'iroq qilganda, mijoz bilan bog'lana olmasa, keyingi muddatni bir haftadan ortiq vaqtga cho'zish mumkin emas.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 51,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "10",
+  "matn": "Operatorlar keyingi qadam yoki kunlik reja bo'yicha qo'ng'iroq qilishi kerak bo'lgan mijozlarga qo'ng'iroq qila olmasa yoki ulgura olmasligini bilsa, bo'lim boshlig'iga aytib, ertasi kuni tugatib qo'yishi shart!",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 52,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "11",
+  "matn": "Operatorlar har qanday sotuvni amalga oshirayotganda, agar mijoz bonus yoki chegirma so'rasa, bu esa narx standartlari o'zgarishiga olib kelsa, ushbu bonus va chegirmalarni bo'lim boshlig'i yoki rahbariyat bilan maslahatlashib olishi va shunga ko'ra mijozga javob aytishi shart. Operatorlar o'zlariga belgilangan limitdan ortiq chegirmalar berishlari mumkin emas. Shuningdek, mijozlar bonus va chegirmalar so'rasa qat'iy “Yo'q” demaslik lozim. Bo'lim boshlig'i bilan gaplashib olishi lozimligini yoki boshqa alternativ variantlarni taqdim etishi lozim. Mijozlarga qat'iy yo'q deyish mumkin emas!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 53,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "12",
+  "matn": "Aloqa operatorlari malakasini oshirish uchun qilingan video darsliklarni to'liq va diqqat bilan ko'rib chiqishlari hamda ularga amal qilishlari shart!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 54,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "13",
+  "matn": "Aloqa operatorlari biror tanishi orqali yoki “sirli mijoz” orqali tekshirilganda, shuningdek ba'zida CRM dasturidagi yozib olingan suhbatlar tekshirilganda, mijoz bilan skriptga zid holatda keraksiz gaplarni gaplashganligi yoki qo'pollik qilinganligi aniqlansa, jarima qo'llaniladi. Bu hol takroran ogohlantirishlardan so'ng qaytarilsa ishdan bo'shatiladi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 55,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "14",
+  "matn": "Barcha aloqa operatorlari aksar holatda amaldagi skriptlarga amal qilgan qilishlari lozim. Ba'zan vaziyat taqozosi bilan kompaniya foydasiga erkin suhbat qilishlari mumkin.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 56,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "15",
+  "matn": "Aloqa operatorlari xonada sokinlik va dadil holda, boshqa xamkasblariga halaqit qilmagan holda suhbatlashishlari, xonada qattiq gapirmasliklari, qattiq xoxolab kulmasliklari va noqulayliklar yaratmasliklari shart",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 57,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "16",
+  "matn": "Aloqa operatorlari birgalikda, bir birlariga yordam va qo'llab – quvvatlash orqali ahilchilikda faoliyat olib borishlari, bo'limda yaxshi muhit yaratishlari, mijozlar qo'pollik qilgan xamkasblarini bir yoqadan bosh chiqarib barcha ko'ngilini ko'taradigan gaplar aytib, unga dalda bo'lishlari shart!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 58,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "17",
+  "matn": "Rahbar, aloqa operatorlari gaplashishi uchun biror mijoz raqamini tashlasa, qabul qilgan xodim “ok” yozishi va darhol mijozga qo'ng'iroq qilishi hamda suhbat natijasini rahbarga batafsil aytib qo'yishi yoki yozib yuborishi shart!",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 60,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "19",
+  "matn": "Agar mijozlar yoki hamkorlar xodimlarning xatolari natijasida rahbarga shikoyat bilan chiqishsa va shikoyat asosli deb topilsa, xodim va bo'lim boshlig'i jarimaga tortiladi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 62,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "21",
+  "matn": "Xodimlar mijozlarga yoki o'zlarining yaqinlari (tanishlari)ga maxsulotlarni tekinga yoki nasiyaga berishlari mumkin emas. Bundan hatti harakatlarni qilish faqat rahbarning ruxsati bilan amalga oshirish shart. Yuqoridagi qoidani buzish jarimaga sabab bo'ladi.",
+  "jarima": "Maxsulot narxi + 100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 63,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "22",
+  "matn": "Ijozlar yoki birorta shaxs, ijtimiy tarmoqlarda yoki telefon orqali manzil yoki kompaniyaga tegishli ochiq ma'lumotlarni so'rasa, darhol kompaniya lokatsiyasi yoki ma'lumotlarini yuborishi shart. Agar 5 daqiqa ichida yubormasa jarima qo'llaniladi. Korxona lokatsiyasini yoki umumiy va doimiy so'raladigan ma'lumotlarni o'zi uchun oson topadigan shaklga keltirib olmasa, turli bahonalar qabul qilinmaydi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 64,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "23",
+  "matn": "Yuqoridagi qoidalarni va umumiy qoidalarni birortasini 1 oy davomida buzmagan xodimlarga bonus yoki mukofot beriladi.",
+  "jarima": "",
+  "bonus": "500 000",
+  "izoh": ""
+ },
+ {
+  "id": 65,
+  "bolim": "Call-markaz qoidalari",
+  "raqam": "24",
+  "matn": "Koll markaz xodimlari kompaniyaning boshqa QOIDAlari va SKRIPTlarni yaxshi bilishlari ularga ham to'liq amal qilishlari shart.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 66,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "1",
+  "matn": "Har bir xodim, ish vaqtida belgilangan tartibdagi formada bo'lishlari shart. Formadagi kattab kichik kamchiliklar uchun jarima belgilanadi.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 67,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "2",
+  "matn": "Shortik, mayka, tapochka, ayol va qizlarga ochiq kiyimlarda bo'lish qat'iyan taqiqlanadi. Bu holat jamoada noqulayliklar bo'lishiga sabab bo'ladi. Formadan tashqari yurishga ruxsat so'ralgan taqdirda ham, yuqoridagi shaklda kiyinib yurish taqiqlanadi. Bayram yoki tadbirlarda milliy liboslarda yurish mumkin.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 68,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "3",
+  "matn": "Korxonada, har bir xodim ismi yozilgan beydjikni ish vaqtida taqib yurishlari shart. Yangi kelgan xodimlar 8 kun ichida o'zlarini ismlari yozilgan beydjiklarga buyurtma berib, qabul qilishlari shart. Beydjiklarni olish beydjiklarni egalarining zimmasiga yuklatiladi.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 69,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "4",
+  "matn": "Korxonaga g'ijim va kir, tizzasi yirtik, o'ziga keng, qizlar uchun badanni shaklini bildiruvchi tor shimlar va kiyimlarda kelish ta'qiqlanadi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 70,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "5",
+  "matn": "Har bir xodim korxonaning kiyinish standartlari bo'yicha, kiyimlarni o'zi 60% gacha miqdorini o'zi to'laydi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 71,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "6",
+  "matn": "Xodim korxona tomonidan o'ziga ajratilgan, kompyuter, telefon kabi uskunalardan faqatgina o'zi foydalanishi mumkin. Boshqa xodimga berilgan jihozlardan rahbarning tasdig'isiz foydalanish mumkin emas.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 72,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "7",
+  "matn": "Xodimlar jixozlarni pokiza tutishlari, chang bo'lganda artishlari hamda ehtiyot qilishlari shart. Ishini tugatgach o'ziga biriktirilgan komyuter va boshqa jihozlarni o'chirishlari shart.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 73,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "8",
+  "matn": "Korxonaga tegishli telefon, kompyuter va shu kabi jihozlarni uyiga olib ketishi mumkin emas. Rahbar ruxsat berganlari bundan mustasno.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 74,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "9",
+  "matn": "Korxonaga tegishli kompyuter va telefon orqali davlat sirlariga oid ma'lumotlarni buzib kirish va davlat siyosatiga qarshi bo'lgan ma'lumotlarni qidirish, ko'rish hamda tarqatish qat'iyan taqiqlanadi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 75,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "10",
+  "matn": "Kompaniyaga tegishli telefon raqamlardan kompaniyaga tegishli guruh va kanallardan boshqasiga a'zo bo'lish qat'iyan taqiqlanadi. Har xil video, rasmlarni yuklash, ta'qiqlangan postlarga “layk” bosish va jamiyat va davlat uchun mumkin bo'lmagan harakatlarni amalga oshirish mumkin emas.",
+  "jarima": "300 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 76,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "11",
+  "matn": "Barcha xodimlar kompaniyaga tegishli telefon raqamlarga ochilgan telegramm messenjeridagi yozishmalarni o'chirib tashlashi mumkin emas.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 77,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "12",
+  "matn": "Xodimlarning telefonlari ish vaqtida ovozsiz holatda bo'lishi qat'iyan taqiqlanadi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 78,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "13",
+  "matn": "Ishlab chiqarish bilan bog'liq xodimlar shaxsiy telefon apparatlarini bo'lim boshlig'i xonasida qoldirishlari shart. Oila a'zolaring zarur qo'ng'iroqlari uchun bo'lim boshlilarining telefon raqamlarini yoki +998 55 151 00 11 raqamini berishlari lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 79,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "14",
+  "matn": "Kompaniyada barcha xodimlar uchun ish vaqti mavsumga qarab e'lon qilingan vaqtda boshlanib, e'lon qilingan vaqtda tugaydi. Ishga kech qolganlar uchun 10 daqiqagacha jarima yozilmaydi. 11-daqiqadan boshlab jarima yoziladi. Jarima summasi har yarim soat uchun 30 000 so'mni tashkil etadi. Rahbardan o'z tartibi bo'yicha ruxsat so'rab, o'sha so'ralgan vaqtga yetib kelgan xodimga jarima qo'llanilmaydi. Kompaniyaning ba'zi bo'limlariga ish vaqti rahbar tasdiqlagan tartib asosida tasdiqlanadi.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 80,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "15",
+  "matn": "Ruxsat so'ramasdan bir kun to'liq ishga kelmagan xodimga 300 000 so'm jarima belgilanadi. Har qanday sababli holat bo'lishidan qat'iy nazar o'z tartibi bo'yicha ruxsat so'rashi shart.",
+  "jarima": "300 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 81,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "16",
+  "matn": "Ish joyini sababsiz, yoki sabab bo'lgan taqdirda ham o'z mafaatini ko'zlab tark etish qat'iyan taqiqlanadi. Bu holat jarimaga solishga sabab bo'ladi.",
+  "jarima": "500 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 82,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "17",
+  "matn": "O'zining shaxsiy sababi bilan dam olish kunidan boshqa ish kunlari ruxsat berilgan xodim, o'zi uchun belgilangan dam olish kunida ishlab berishi shart. Shaxsiy ishi uchun ruxsat berilib va dam olish kuni ham ishga kelmaslik mumkin emas.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 83,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "18",
+  "matn": "Xodimlar ishdan ketish sababini va vaqtini 15 kun oldin rahbarga ma'lum qilgan holda bildirishnoma yozib yoki og'zaki ogohlantirib qo'yishlari shart. Ushbu qoidani buzib, ruxsat berilmasdan ish joyini tark etgan xodim jarimaga tortiladi.",
+  "jarima": "1 000 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 84,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "19",
+  "matn": "Xodimning ota-onasi (yoki turmush o'rtog'i) ish vaqtida zaruriy holatga ko'ra chaqirsa va xodim ruxsat so'rashi uchun vaqt tig'iz bo'lsa, hech qanday ruxsatsiz ishxonadan ketishi mumkin. Bunday holatda jarima belgilanmaydi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 85,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "20",
+  "matn": "Barcha xodimlar zavodga kirishdagi turniketdan o'tishlari shart. Turniket ishlamay qolsa maxsus daftardan kelgan va ketgan vaqtlarini yozib ro'xytdan o'tishlari lozim.",
+  "jarima": "50 000 + o'sha kun uchun ish haqi belgilanmaydi",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 86,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "21",
+  "matn": "Bir kundan ortiq vaqt ishga kelmaslik uchun ruxsat so'ragan xodim rahbar bilan yuzma-yuz so'rashi shart.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 87,
+  "bolim": "Kiyinish, telefon va ishga kelish qoidalari",
+  "raqam": "22",
+  "matn": "Yangi kelgan va sinovda bo'lgan xodimlar ham zavodga kirishda turneketdan o'tishlari shart. Aks holda sinovdagi qoidalarga amal qilmagan deb hisoblanadi va jarimaga tortiladi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 90,
+  "bolim": "Ishga qabul qilish qoidalari",
+  "raqam": "3",
+  "matn": "Ishga qabul qilinayotgan xodimlar pasportidan nusha, agar diplomi bo'lsa nusha, 3*4 rasm va mahallasidan ma'lumotnoma taqdim etadilar va ushbu xujjatlar ularning papkasida saqlanadi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 94,
+  "bolim": "Ishga qabul qilish qoidalari",
+  "raqam": "7",
+  "matn": "Sinov muddatiga olingan xodimga rahbar tomonidan ustoz biriktiriladi va yangi xodim ustozga bo'yinsunishi, bilmagan va tushunmagan holatlarni ustozidag so'rib olishi kerak. Ustoz 10 kunlik sinov muddatida shogirdini quyidagi tartibda baholab boradi. Kun davomida qilingan ishlarni bajarganiga qarab – 1 ball. Intiluvchanligiga qarab – 1 ball. Bo'sh vaqtida nimalar bilan shug'ullanishiga qarab – 1 ball. Agarda yuqoridagi amallarni yuajarmasa – 0 ball. Jarima 50 000 so'm. Baholashdan maqsad, shogird 10 kunlik sinov muddati o'tgandan so'ng, imtihon qilinganda, umumiy ballar yig'indisi 15 dan past bo'lsa, ishga olinmaydi, imtihon ham qilinmaydi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": "50 000"
+ },
+ {
+  "id": 97,
+  "bolim": "Ishga qabul qilish qoidalari",
+  "raqam": "10",
+  "matn": "Shortik, mayka, tapochka, tizzasi yirtiq shim, ayol qizlarga ochiq kiyimlarda bo'lish qat'iyan taqiqlanadi. Bu holat jamoada noqulayliklarga sabab bo'ladi. Formadan tashqari yurishga ruxsat berilgan taqdirda ham, yuqoridagi shaklda kiyinib yurish TAQIQLANADI.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": "200 000"
+ },
+ {
+  "id": 107,
+  "bolim": "Ishga qabul qilish qoidalari",
+  "raqam": "20",
+  "matn": "Agar ustoz yangi shogirdni yaxshi tarbiyalamasa, unga yetarlicha ma'lumotlarni bermasa va e'tibor qaratmasa ustozga jarima belgilanadi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": "200 000"
+ },
+ {
+  "id": 112,
+  "bolim": "Ombor bo'limi qoidalari",
+  "raqam": "5",
+  "matn": "Ombor bo'limi boshlig'i va omborchilar qabul qilib olinayotgan maxsulotlarni tekshirib olishi shart. Yaroqsiz maxsulotlarni qabul qilishi mumkin emas. Yaroqsiz maxsulotlar to'g'risida hisobotlarda yozib qo'yishi lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 117,
+  "bolim": "Ombor bo'limi qoidalari",
+  "raqam": "10",
+  "matn": "Oy yakuni bo'yicha o'z majburiyatlarini sidqidildan bajargan xodimlarga rag'batlantirish ombor mudirining taklifiga binoat amalga oshiriladi. Ombor mudiri vijdonan rahbarga taklif kiritishi kerak.",
+  "jarima": "",
+  "bonus": "300 000",
+  "izoh": ""
+ },
+ {
+  "id": 120,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "3",
+  "matn": "Dam olishi belgilangan xodimlar ba'zan uzrli sabablarga ko'ra ishga chiqmagan xaydovchi yoki yordamchilar o'rniga kelgusida dam olish kunini ko'chirish hisobidan, ishlagan vaqtiga qo'shimcha haq to'lash asosida ishga jalb qilinishlari mumkin. Bunda jalb qilingan xodim sababsiz ishga chiqmasligi mumkin emas!",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 121,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "4",
+  "matn": "Bo'lim xodimlari quyidagilarga majburdirlar: yo'lga chiqishdan oldin transport vositasining texnik sozligini, tozaligini va to'liq jihozlanganligini tekshirishi; maxsus forma va ust boshlari tozaligiga; soch soqoli tatiblanganligiga; mehnatni muhofaza qilish talablariga, texnologiya intizomiga, mehnat xavfsizligi va ishlab chiqarish sanitariyasi qoidalariga rioya etishi; ish beruvchining mol-mulkiga (shu jumladan uchinchi shaxslarning ish beruvchida turgan mol-mulkiga, agar ish beruvchi ushbu mol-mulkning but saqlanishi uchun javobgar bo'lsa) nisbatan ehtiyotkorona munosabatda bo'lishi; boshqa xodimlarning o'z mehnat majburiyatlarini bajarishiga to'sqinlik qiluvchi harakatlarni sodir etmasligiga; harakatlanish vaqtida transport vositasining texnik sozligini ta'minlashi; harakatlanishni boshlashdan oldin, transport vositasining eshiklari yopilganligiga, yuk tashish uchun maxsus jihozlangan transport vositalarida yuk tashiyotganda Yo'l Harakati Qoidalari (Qoidalar)ning tegishli bandi talablari bajarilganligiga ishonch hosil qilishi; harakatlanish jarayonida boshqa yo'l harakati qatnashchilariga, ayniqsa, piyodalar, bolalar, nogironlar, qariyalarga va velosipedchilarga nisbatan ehtiyotkorlik choralarini ko'rishi; sutkaning qorong'i vaqtida va yetarlicha ko'rinmaydigan sharoitda majburiy to'xtagan transport vositasining haydovchisi ta'mirlash maqsadida yo'lning qatnov qismiga chiqishdan oldin nur qaytargichli maxsus jilet kiyib olishi (yengil va yuk avtomobili, avtobus va g'ildirakli traktorlar haydovchilari; harakatlanish vaqtida avariya holatini yuzaga keltirmasliklariga; o'z boshimchalik bilan biriktirilgan transport vositasidan boshqa transport vositasiga o'zgartirishga; Yo'l harakati Qoidalariga so'zsiz amal qilishga; Transport vositasini spirtli ichimliklar, giyohvandlik vositalari, ularning analoglari, psixotrop yoxud kuchli ta'sir qiluvchi moddalar ta'sirida yoki o'zgacha tarzda mast holatda, sezgirlik va e'tiborni susaytiradigan dori-darmonlar ta'sirida, yo'l harakati xavfsizligiga tahdid soladigan charchoqlik va betoblik holatida boshqarmaslikka; Har qanday mastlik holatida, sezgirlik va e'tiborni susaytiradigan dori-darmonlar ta'sirida, yo'l harakati xavfsizligiga tahdid soladigan charchoqlik va betoblik holatida bo'lgan, shuningdek, tegishli toifadagi transport vositasini boshqarish huquqini beruvchi haydovchilik guvohnomasi bo'lmagan, yo'l varaqasida yoki transport vositalari egalarining fuqarolik javobgarligini majburiy sug'urta qilish bo'yicha sug'urta polisida ism-familiyasi ko'rsatilmagan (transport vositalari egalarining fuqarolik javobgarligini majburiy sug'urta qilish bo'yicha shartnoma ushbu transport vositasidan cheklanmagan shaxslarning foydalanilishini hisobga olgan holda tuzilgan hollardan tashqari) shaxslarga transport vositasini boshqarish uchun topshirishmaslikka; Tormoz tizimi, rul boshqaruvi ishlamayotgan, ulagich moslamasi (avtopoyezd tarkibida) nosoz bo'lgan, sutkaning qorong'i vaqtida yoki ko'rinish cheklangan vaziyatlarda yonmaydigan fara chiroqlari va orqa gabarit fara chiroqlari, yomg'ir yoki qor yog'ayotgan vaqtda oyna tozalagich ishlamaydigan transport vositasini boshqarmaslikka; Tegishli ruxsatsiz transport vositalariga maxsus texnik jihoz (ratsiya, sirena va shu kabilar)lar o'rnatmaslikka; Transport vositalarining tashkiliy jamlanmasi, shu jumladan piyodalar jamlanmalari harakatiga xalaqit berish va ular orasiga kirishmaslikka; Transport vositasini boshqarish paytida telefondan (telefondan quloqchinlar orqali va qo'llarni ishlatmasdan turib so'zlashuvlar olib borish imkoniyatini beradigan boshqa uskunalar orqali foydalanmaslik bundan mustasno), transport vositasi salonining old qismiga o'rnatilgan tele, videomonitordan tele, videodasturlarni tomosha qilish uchun foydalanmaslikka; Aholi punktlarida transport vositalarining magnitofon va ovoz chiqaruvchi boshqa apparaturalarni hamda dvigatel shovqinini belgilangan me'yordan baland ovozda qilib foydalanmaslikka.",
+  "jarima": "Har bir qoida buzarlik uchun 100 000 so'm jarimaga tortiladi",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 122,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "5",
+  "matn": "Transport vositasining haydovchisi o'z boshqarayotgan transport vositasiga mas'uldir. U agarda o'zining aybi bilan transport vositasining sozligini tekshirmasdan harakatlansa, yo'l harakat xodisasi o'zining aybi bilan sodir etilsa, yo'l harakat xodisasi qasddan yoki ehtiyotsiz natijasida sodir etilsa, yetkazilgan zarar to'liq haydovchi hisobidan qoplanadi. Agar yetkazilgan xaydovchi tomonidan to'liq qoplanmasa yoki qoplashdan bosh tortsa huquqni muhofaza qiluvchi organlarga murojaat qilish haqida ogohlantiriladi. Agar fors major holat bo'lsa, zarar undirilmaydi va jarima qo'llanilmaydi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 123,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "6",
+  "matn": "Ish beruvchi tomonidan transport vositasi bilan birga faoliyat olib borayotgan xaydovchilarga kompaniya ishi bilan bog'liq yoqilgi va moylash harajatlarini o'z zimmasiga oladi. Bundan tashqari barcha harajatlar haydovchi hisobidan amalga oshiriladi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 124,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "7",
+  "matn": "Agarda xodim kompaniya mulkiga tazovuz yoki o'g'rilik qilsa, qasddan va ehtiyotsizlik natijasida zarar yetkazsa, yetkazilgan zararni xodim o'zining shaxsiy mulkidan qoplash majburiyatini oladi.",
+  "jarima": "500 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 125,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "8",
+  "matn": "Xaydovchi o'zining shaxsiy yoki kompaniya mulki bo'lgan transport vositasini boshqarishda yo'l qo'ygan transport hodisasi uchun yuzaga kelgan jarima yoki to'lovlar (ishonchnoma, sug'urta va boshqalar)ni o'zi hisobidan amalga oshiradi.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 126,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "9",
+  "matn": "Transport vositasiga egalik qilish huquqi haydovchida bo'lgan transport vositalariga kompaniya logotipi yopishtirilganda mazkur nakleykalarni muddatidan oldin olib tashlashi, qoida buzarlik natijasi ishdan bo'shatilganda, muddatidan oldin olib tashlaganda, mazkur yopishtirish bilan bog'liq barcha harajatlarni xaydovchi o'z hisobidan to'laydi.",
+  "jarima": "1 000 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 127,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "10",
+  "matn": "Ushbu bo'limning barcha xodimlari oylik rejani va uni bajarish uchun zaruriy ma'lumotlarni to'liq bilishlari shart. Bilmaslik jarimaga sabab bo'ladi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 128,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "11",
+  "matn": "Bo'lim hodimlari 15 kun oldin rahbarni ogohlantirishsiz ishdan bo'shashlari mumkin emas.",
+  "jarima": "1 000 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 129,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "12",
+  "matn": "Haydovchilar o'zi boshqarayotgan transportda boshliq hisoblanadi. Yordamchilar bilan baravar mijozlarga xizmat ko'rsatishlari va ko'proq mas'uliyatni o'z zimmalariga olishlari shart. Yordamchilar haydovchilarning topshiriqlarini so'zsiz bajarishlari, oylik reja va ko'rsatgichlarni birgalikda bajarishga harakat qilishlari lozim.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 130,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "13",
+  "matn": "Haydovchilar yuk tashish uchun mas'uliyatni to'liq yordamchilarga yuklab qo'yishlari mumkin emas. Qoida buzilganda jarima qo'llaniladi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 131,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "14",
+  "matn": "Yordamchilar haydovchilarning hatti-harakatlaridan norozi bo'lgan hollarda, bo'lim boshlig'iga shikoyat qilishlari lozim. O'z ihtiyorlaricha chora ko'rishga, janjal qilib, kompaniyada ahllichilikni buzishga sababchi bo'lmasliklari shart!",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 132,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "15",
+  "matn": "Kompaniyaga tegshili transport vositalarini kun oxirida yuvib-tozalab, ertangi kun uchun shay holatga keltirib, zavod hududida qoldirishlari shart! Har qanday vaziyatda shaxsiy ishlariga haydashlari mumkin emas. Ayrim hollarda kompaniya rahbariyati ruxsati bilan olib ketishlari mumkin. Bunda yoqilg'i haqqini to'lashi yoki o'zi uchun yetarli yoqilg'i qo'yishi shart. Qoidani buzish jarimaga sabab bo'ladi.",
+  "jarima": "200 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 133,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "16",
+  "matn": "Barcha haydovchilar zavod hududida o'zlariga tegishli transport vositalarini tartibdi, bir qator qilib joylashtirishlari hamda boshqa haydovchilarga noqulaylik tug'dirmasliklari shart.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 134,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "17",
+  "matn": "Transport bo'limi xodimlari bo'lim boshlig'i boshchiligida 1 oyda kamida 1 marotaba o'zaro yig'inlar o'tkazishlari, choyxona tashkil qilishlari tavsiya qilinadi. Mazkur yig'inlarda avval kompaniyada ishlab, qasdan zarar yetkazgan, qilgan ishlari sababli kompaniyadan ishdan bo'shatilgan va kompaniya sha'niga haqoratli so'zlar bilan tuxmat qilib yurgan sobiq xodimlar bilan uchrashishlari mumkin emas. Qoidani buzish jarimaga sabab bo'ladi.",
+  "jarima": "500 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 135,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "18",
+  "matn": "Oy davomida 3 marotaba yirik jarima olgan xodimlar, kompaniyaga yetkazilgan zararlarni qoplab va jarimani to'lab, bundan tashqari ishdan bo'shatilishi mumkin.",
+  "jarima": "Yetkazilgan zarar + 1 000 000 so'm",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 136,
+  "bolim": "Transport bo'limi qoidalari",
+  "raqam": "19",
+  "matn": "Xodimlarga yuqoridagi QOIDAlarning hech birini buzmasa oy yakuni bo'yicha bo'lim boshlig'ining xulosasiga ko'ra BONUS beriladi.",
+  "jarima": "",
+  "bonus": "500 000",
+  "izoh": ""
+ },
+ {
+  "id": 138,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "2",
+  "matn": "Xodimlar ishga o'z vaqtida kelishi, maxsus formada bo'lishlari va 10 daqiqa ichida o'zlarini ishga tayyor xolga keltirishlari va ishga kirishishlari lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 140,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "4",
+  "matn": "Dastlab, ishlab chiqarish binosini belgilangan tartibda tozalab, ish joylarini tartibga keltirishlari shart!",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 141,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "5",
+  "matn": "Ish vaqti boshlanishi umumiy e'longa qilingan vaqtda boshlanadi. Ammo xodimlar o'sha belgilangan vaqtdan barvaqt kelishlari va ish vaqti boshlanishiga tayyorgarlik ko'rishlari lozim.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 142,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "6",
+  "matn": "Barcha xodimlar zavod xudidaga kirish joyidan elektron turniketdan o'tishlari shart. Turniketdan o'tmagan xodimlar uchun o'sha kungi ish haqi hisoblanmaydi.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 145,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "9",
+  "matn": "Har bir xodim o'ziga biriktirilgan vazifalarni sifatli va vijdonan bajarishi, ishlab chiqarilayotgan suvning ichki va tashqi holatining toza bo'lishligiga javobgardirlar. Xato yoki ehtiyotsizlik natijasida, yohud qasddan suvni qadoqlashda kamchiliklarga yo'l qo'ysa jarimaga tortilishiga sabab bo'ladi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 146,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "10",
+  "matn": "Xodim ishga kelmaslik uchun 1 kun avval avvalambor bo'lim boshlig'idan, agar u ish joyida bo'lmasa rahbardan ruxsat so'rashi shart. Sababsiz yoki belgilangan vaqtda ruxsat so'ramasdan ishga kelish tartibini buzgan xodim jarimaga tortiladi.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 147,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "11",
+  "matn": "Shortik, mayka, shippak, ayol qizlarimiz ochiq kiyimlarda bo'lishi qat'iyan taqiqlanadi. Formadan tashqari kiyinishga ruxsat so'ralgan taqdirda yoki forma bo'lmagan paytda yuqoridagi ochiq va e'tiborni tortadigan kiyimlarda bo'lish TAQIQLANADI.",
+  "jarima": "100 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 148,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "12",
+  "matn": "Xodimlar haydovchilar tomonidan qayta ishlab chiqarish olib kelingan bo'sh kapsulalarni qabul qilishda, belgilangan qaoidalarga amal qilinmasa, haydovchilarga va ularning yordamchilariga e'tiroz bildirishlari va bu haqda o'z bo'lim boshliqlariga xabar berishlari shart.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 150,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "14",
+  "matn": "Ruxsat so'ramasdan bir kun to'liq ishga kelmagan xodimga 300 000 so'm jarima belgilanadi. Agar 3 marta bir oydavomida shu kabi qo'pol harakatlar qayta sodir etilsa ishdan bo'shatiladi.",
+  "jarima": "300 000",
+  "bonus": "--",
+  "izoh": ""
+ },
+ {
+  "id": 153,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "17",
+  "matn": "Ishlab chiqarish bo'limi xodimlari tsexga rahbar yoki u bilan birga kelgan mehmonlar kelsa, qo'lini ko'ksiga qo'yib, yoki xurmat va odob bilan salom berishlari lozim. Yoki aksincha ular salom bersa odob bilan alik olshilari lozim. Rahbar yoki mehmonlar o'zlari birinchi bo'lib qo'l berib ko'rishmasalar, xodimlar ko'l uzatib so'rashmasliklari kerak.",
+  "jarima": "30 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 154,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "18",
+  "matn": "Xodimlarning biror taklif yoki shikoyatlari bo'lsa, maxsus jurnalga yozishlari yoki bo'lim boshliqlariga og'zaki yetkazishlari mumkin. Yaxshi takliflar uchun bonus berilishi mumkin.",
+  "jarima": "",
+  "bonus": "100 000",
+  "izoh": ""
+ },
+ {
+  "id": 155,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "19",
+  "matn": "Xodimlar o'zaro janjallar qilishlari va ovozlarini bir-birlariga ko'tarib gapirishlari, har qanday shaklda baqirishlari, haqorat qilishlari mumkin emas.",
+  "jarima": "1 000 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 156,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "20",
+  "matn": "Xodimlar korxona atrofida, mijozlar va boshqa har qanday shaxslar bilan janjal yoki muammoli holatlar yuzaga keltirishlari mumkin emas. “S soboy” uchun kelgan mijozlarga har qanday xodim bo'lishidan qat'iy nazar avvalambor “salom” berib, keyin “nima xizmat”ligini so'rashlari va zudlik bilan tegishli javobgar xodimga xabar berishlari yoki o'zlari chaqqonlik bilan xizmat qilishlari SHART!",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 158,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "22",
+  "matn": "Bo'lim boshlig'i va xodimlar kompaniya tomonidan ishonib topshirilgan hom ashyoni iqtisod qilib ishlatishlari, uskunalarni avaylab asrashlari, sifatli maxsulot ishlab chiqarish uchun diqqat e'tiborli bo'lishlari, vijdonan halol ishlari lozim.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 159,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "23",
+  "matn": "Ish kuni yakunida barcha xodimlar o'zlariga ishlagan joylarini tartibga keltirib qo'ymoqliklari, keyingi ish kuniga tayyorgarlik ko'rib ishlatilgan asbob-uskunalarni o'z joyiga tozalab olib borib qo'ymoqliklari shart. Tartibsiz holda va qarovsiz qoldirilgan uskunalar aniqlansa, barcha xodimlar jarimaga tortiladi.",
+  "jarima": "50 000",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 160,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "24",
+  "matn": "Xodimlar kompaniya tomonidan tashkil qilib boriladigan har qanday tadbir va tashkiliy ishlarda faol qatnashmoqliklari zarur.",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ },
+ {
+  "id": 162,
+  "bolim": "Ishlab chiqarish bo'limi qoidalari",
+  "raqam": "26",
+  "matn": "Kompaniya qadriyatlarini barcha birdek xurmat qilmog'i va unga amal qilmog'i shart!",
+  "jarima": "",
+  "bonus": "",
+  "izoh": ""
+ }
+]

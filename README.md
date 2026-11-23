@@ -6,6 +6,7 @@ Server va pulsiz ishlaydi. Har kuni (Toshkent vaqti):
 |---|---|
 | ~08:05 | Yo'l belgisi posti (rasm + ma'lumot) |
 | ~09:05 | Kun hikmati (sana + tarixda bugun) — guruh ID kiritilgach |
+| ~10:05 | Kunlik qoida: xodimlar uchun 1 ta ichki qoida (AI siz, hujjatdagidek) |
 | ~20:05 | Yo'l belgisi posti (rasm + ma'lumot) |
 
 GitHub jadvali bir necha daqiqa kechikishi mumkin.
@@ -47,3 +48,14 @@ Kun hikmati ham xuddi shunday sinaladi (guruh ID kiritilmagan bo'lsa ham, sinov 
 - Ishga tushish xato bersa, GitHub repozitoriy egasiga email yuboradi.
 - Gemini bepul limiti tugasa, skript ikkinchi modelga o'tadi (`GEMINI_MODELS` o'zgaruvchisi orqali o'zgartiriladi).
 - Belgi rasmi Wikimedia'da topilmasa, o'sha belgi `rasm_yoq` bo'ladi va keyingisi yuboriladi.
+
+
+## Kunlik qoida (xodimlar uchun ichki qoidalar)
+
+- Har kuni ~10:05 da guruhning **679-mavzusiga** 1 ta qoida yuboriladi (`data/kunlik_qoidalar.json`, 99 ta noyob qoida).
+- Qoidalar takrorlanmaydi; 99 kundan keyin yangi davra boshlanadi. Holat `data/kunlik_qoida_holat.json` da saqlanadi (bot o'zi commit qiladi).
+- Matn hujjatdagidek beriladi, AI ishlatilmaydi.
+- Uzun qoida (3500 belgidan ortiq) bir nechta xabarga bo'linadi, kesilmaydi.
+- Bir kunda ikkinchi marta yuborilmaydi (qo'lda "Run workflow" bosilsa ham). Majburan yuborish: "Bugun yuborilgan bo'lsa ham yana yuborish" katagi.
+- Sozlamalar (ixtiyoriy, GitHub Variables): `KUNLIK_CHAT_ID` (standart `-1002475433505`), `KUNLIK_THREAD_ID` (standart `679`), `BOT_USERNAME` (postga "Savolingiz bormi? @bot" qatorini qo'shadi).
+- Sinash: Actions -> Kunlik qoida -> Run workflow -> "Sinov" katagi belgilangan.
