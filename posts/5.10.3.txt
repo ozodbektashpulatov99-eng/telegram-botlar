@@ -1,0 +1,7 @@
+🚦 5.10.3 — Belgilangan yo'nalishli transport vositalari uchun yo'l
+
+Nimani anglatadi: Belgilangan yo'nalishli transport vositalari uchun alohida yo'l borligini bildiradi.
+
+Qayerda qo'llanadi: Jamoat transporti yo'llari boshlanishida.
+
+Haydovchi uchun: Bu yo'lga oddiy transport bilan chiqmang.

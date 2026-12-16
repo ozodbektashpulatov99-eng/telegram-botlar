@@ -1,0 +1,7 @@
+🚦 1.13 — Tik nishablik
+
+Nimani anglatadi: Oldinda tik pastga tushish (qiyalik) borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Tik qiyalik boshlanishidan oldin.
+
+Haydovchi uchun: Past uzatmaga o'ting, tormozni ehtiyotkor ishlating, tezlikni oshirib yubormang.

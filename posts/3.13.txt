@@ -1,0 +1,7 @@
+🚦 3.13 — Cheklangan balandlik
+
+Nimani anglatadi: Belgida ko'rsatilgan balandlikdan baland transport vositalarining o'tishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Past ko'priklar va tonnellar oldida.
+
+Haydovchi uchun: Mashinangiz va yukingiz balandligini tekshiring, baland bo'lsa boshqa yo'ldan boring.

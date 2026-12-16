@@ -1,0 +1,7 @@
+🚦 1.30 — Boshqa xavf-xatar
+
+Nimani anglatadi: Belgilanmagan boshqa xavf borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Boshqa ogohlantiruvchi belgilar bilan qoplanmagan xavfli uchastkalar oldida.
+
+Haydovchi uchun: Ehtiyot bo'ling, tezlikni kamaytiring, oldinda nima xavf borligini kuzating.

@@ -1,0 +1,7 @@
+🚦 3.10 — Piyodalarning harakatlanishi taqiqlangan
+
+Nimani anglatadi: Piyodalarning harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Piyodalar uchun xavfli yo'l qismlari oldida.
+
+Haydovchi uchun: Piyodalar bu yerdan o'tmasligi kerak, haydovchilar esa piyodalarning bo'lishi mumkinligini unutmasin.

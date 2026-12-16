@@ -1,0 +1,7 @@
+🚦 7.8 — Pullik xizmat ko'rsatish joyi
+
+Nimani anglatadi: Pullik xizmat ko'rsatilishini bildiradi.
+
+Qayerda qo'llanadi: To'xtab turish yoki xizmat belgilari tagida.
+
+Haydovchi uchun: To'xtab turish yoki xizmat uchun to'lovni unutmang.

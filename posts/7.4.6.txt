@@ -1,0 +1,7 @@
+🚦 7.4.6 — Transport vositasining turi
+
+Nimani anglatadi: Asosiy belgi qaysi transport turiga tegishli ekanini ko'rsatadi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Belgi sizning transportingizga tegishli bo'lsa, unga amal qiling.

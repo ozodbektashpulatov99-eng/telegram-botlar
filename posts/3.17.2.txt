@@ -1,0 +1,7 @@
+🚦 3.17.2 — Xavf-xatar
+
+Nimani anglatadi: Xavfli joy borligini bildiradi; to'xtamasdan o'tish taqiqlanadi.
+
+Qayerda qo'llanadi: Hodisa bo'lgan yoki xavf tug'ilgan joylar oldida.
+
+Haydovchi uchun: To'xtang, vaziyatni baholang va faqat xavfsiz bo'lsa davom eting.

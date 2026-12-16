@@ -1,0 +1,7 @@
+🚦 1.26 — Toshlar tushishi
+
+Nimani anglatadi: Tog' yon bag'ridan toshlar yo'lga tushishi mumkinligini ogohlantiradi.
+
+Qayerda qo'llanadi: Tog'li, qoyali yo'l qismlari oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, yo'lda tushgan toshlarga ehtiyot bo'ling, keraksiz to'xtamang.

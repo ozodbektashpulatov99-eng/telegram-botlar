@@ -1,0 +1,7 @@
+🚦 1.32 — Tirbandlik
+
+Nimani anglatadi: Oldinda tirbandlik bo'lishi mumkinligini ogohlantiradi.
+
+Qayerda qo'llanadi: Tirbandlik ko'p bo'ladigan yo'l qismlari oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, oldingi mashinadan masofa saqlang, to'xtab qolishga tayyor turing.

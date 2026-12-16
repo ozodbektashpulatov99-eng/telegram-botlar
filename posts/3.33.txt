@@ -1,0 +1,7 @@
+🚦 3.33 — Portlovchi va yonuvchan yuklarga ega transport vositalarining harakati taqiqlangan
+
+Nimani anglatadi: Portlovchi va yonuvchan yuk tashiydigan transport vositalarining harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Tonnel va aholi zich joylar oldida.
+
+Haydovchi uchun: Portlovchi yoki yonuvchan yuk bilan bu yo'ldan yurmang.

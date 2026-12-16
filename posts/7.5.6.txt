@@ -1,0 +1,7 @@
+🚦 7.5.6 — Amal qilish vaqti
+
+Nimani anglatadi: Asosiy belgi amal qiladigan vaqtni ko'rsatadi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Faqat ko'rsatilgan vaqt oralig'ida talabga amal qiling.

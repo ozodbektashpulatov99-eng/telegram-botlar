@@ -1,0 +1,7 @@
+🚦 3.21 — Quvib o'tish taqiqlangan hududning oxiri
+
+Nimani anglatadi: Quvib o'tish taqiqlangan hududning tugaganini bildiradi.
+
+Qayerda qo'llanadi: Taqiq tugaydigan yo'l qismida.
+
+Haydovchi uchun: Endi quvib o'tishingiz mumkin, lekin faqat yo'l xavfsiz bo'lsa.

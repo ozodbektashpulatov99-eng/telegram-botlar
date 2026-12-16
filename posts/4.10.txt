@@ -1,0 +1,7 @@
+🚦 4.10 — Otda yurish yo'li
+
+Nimani anglatadi: Otliqlar uchun alohida yo'l borligini bildiradi.
+
+Qayerda qo'llanadi: Otda yurish yo'llari boshlanishida.
+
+Haydovchi uchun: Mashina bilan bu yo'lga chiqmang.

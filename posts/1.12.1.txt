@@ -1,0 +1,7 @@
+🚦 1.12.1 — Xavfli burilishlar
+
+Nimani anglatadi: Yo'lda ketma-ket xavfli burilishlar borligini ogohlantiradi; birinchi burilish o'ngga.
+
+Qayerda qo'llanadi: Egri-bugri tog' va qiyalik yo'llarda.
+
+Haydovchi uchun: Tezlikni pasaytiring, o'z bo'lagingizda qoling, quvib o'tmang.

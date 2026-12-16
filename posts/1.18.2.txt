@@ -1,0 +1,7 @@
+🚦 1.18.2 — Yo'lning torayishi
+
+Nimani anglatadi: Yo'l o'ng tomondan torayishini ogohlantiradi.
+
+Qayerda qo'llanadi: O'ng tomondan torayadigan yo'l qismi oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, boshqa transport bilan bo'laklarni to'g'ri taqsimlang.

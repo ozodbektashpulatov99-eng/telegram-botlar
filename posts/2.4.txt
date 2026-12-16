@@ -1,0 +1,7 @@
+🚦 2.4 — Yo'l bering
+
+Nimani anglatadi: Chorrahada boshqa yo'ldagi transportga yo'l berish kerakligini bildiradi.
+
+Qayerda qo'llanadi: Ikkinchi darajali yo'l asosiy yo'lga chiqadigan chorraha oldida.
+
+Haydovchi uchun: Chorrahadan oldin to'xtashga tayyor turing, asosiy yo'ldagi transportga yo'l bering.

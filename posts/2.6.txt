@@ -1,0 +1,7 @@
+🚦 2.6 — Ro'para harakatlanishning ustunligi
+
+Nimani anglatadi: Tor yo'l qismida ro'paradan kelayotgan transportga nisbatan sizda ustunlik borligini bildiradi.
+
+Qayerda qo'llanadi: Tor yo'l qismidan oldin.
+
+Haydovchi uchun: Ustunlik sizda, lekin ro'paradan kelayotgan transportning harakatini kuzating.

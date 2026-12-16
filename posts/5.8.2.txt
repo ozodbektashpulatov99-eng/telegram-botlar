@@ -1,0 +1,7 @@
+🚦 5.8.2 — Bo'lak bo'yicha harakatlanish yo'nalishi
+
+Nimani anglatadi: Bo'lak bo'yicha harakatlanish yo'nalishini ko'rsatadi.
+
+Qayerda qo'llanadi: Chorraha oldida, yo'lning ustidagi yoki yonidagi belgida.
+
+Haydovchi uchun: Burilishdan oldin kerakli bo'lakka o'ting.

@@ -1,0 +1,7 @@
+🚦 4.6.2 — Piyoda va velosipedlar birgalikda harakatlanish yo'lining oxiri
+
+Nimani anglatadi: Piyoda va velosipedchilar birgalikda harakatlanadigan yo'l tugaganini bildiradi.
+
+Qayerda qo'llanadi: Umumiy piyoda-velosiped yo'lkasi tugaydigan joyda.
+
+Haydovchi uchun: Yo'l tugadi, umumiy yo'l qoidalariga amal qiling.

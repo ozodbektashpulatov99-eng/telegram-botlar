@@ -1,0 +1,7 @@
+🚦 1.31.3 — Burilishning yo'nalishi
+
+Nimani anglatadi: Yo'lning burilish yo'nalishini ko'rsatadi; yo'l keskin burilishlar bilan davom etadi.
+
+Qayerda qo'llanadi: Ko'rinish cheklangan, tez-tez burilgan yo'l qismida.
+
+Haydovchi uchun: Tezlikni pasaytiring, burilish yo'nalishini belgidan kuzating.

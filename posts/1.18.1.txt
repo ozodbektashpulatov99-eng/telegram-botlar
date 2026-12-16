@@ -1,0 +1,7 @@
+🚦 1.18.1 — Yo'lning torayishi
+
+Nimani anglatadi: Yo'l ikki tomondan torayishini ogohlantiradi.
+
+Qayerda qo'llanadi: Qatnov qismi torayadigan joylar oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, ro'paradan kelayotgan transport bilan ehtiyot bo'ling.

@@ -1,0 +1,7 @@
+🚦 5.11.1 — Qayirilish joyi
+
+Nimani anglatadi: Qayrilish mumkin bo'lgan joyni ko'rsatadi.
+
+Qayerda qo'llanadi: Qayrilish uchun ajratilgan joylarda.
+
+Haydovchi uchun: Qayrilishdan oldin to'g'ri bo'lakka o'ting va boshqa transportga yo'l bering.

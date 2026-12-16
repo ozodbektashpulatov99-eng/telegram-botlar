@@ -1,0 +1,7 @@
+🚦 3.7 — Tirkama bilan harakatlanish taqiqlangan
+
+Nimani anglatadi: Tirkamali transport vositalarining harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Tirkamali transport o'tishi xavfli yo'l qismlari oldida.
+
+Haydovchi uchun: Tirkamali bo'lsangiz, boshqa yo'ldan aylanib o'ting.

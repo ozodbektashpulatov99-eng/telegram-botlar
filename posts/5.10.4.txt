@@ -1,0 +1,7 @@
+🚦 5.10.4 — Belgilangan yo'nalishli transport vositalari uchun yo'lning oxiri
+
+Nimani anglatadi: Belgilangan yo'nalishli transport vositalari uchun ajratilgan yo'l tugaganini bildiradi.
+
+Qayerda qo'llanadi: Jamoat transporti yo'li tugaydigan joyda.
+
+Haydovchi uchun: Endi umumiy yo'l qoidalariga amal qiling.

@@ -1,0 +1,7 @@
+🚦 3.23 — Yuk avtomobillarida quvib o'tish taqiqlangan hududning oxiri
+
+Nimani anglatadi: Yuk avtomobillari uchun quvib o'tish taqiqi tugaganini bildiradi.
+
+Qayerda qo'llanadi: Taqiq tugaydigan yo'l qismida.
+
+Haydovchi uchun: Yuk avtomobili haydovchisi endi xavfsiz bo'lsa quvib o'tishi mumkin.

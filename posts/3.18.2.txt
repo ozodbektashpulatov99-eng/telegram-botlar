@@ -1,0 +1,7 @@
+🚦 3.18.2 — Chapga burilish taqiqlanadi
+
+Nimani anglatadi: Chapga burilish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Chapga burilish xavfli yoki mumkin bo'lmagan chorrahalarda.
+
+Haydovchi uchun: Chapga burilmang, belgilangan boshqa yo'nalishdan yuring.

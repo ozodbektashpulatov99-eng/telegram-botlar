@@ -1,0 +1,7 @@
+🚦 5.7.1 — Bir tomonlama harakatlanish yo'liga chiqish (o'ngga)
+
+Nimani anglatadi: Bir tomonlama yo'lga o'ngdan chiqilishini bildiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'lga kirish joyida.
+
+Haydovchi uchun: Ko'rsatilgan yo'nalishda yuring.

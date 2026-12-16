@@ -1,0 +1,7 @@
+🚦 5.21.2 — Yo'nalishlar ko'rsatkichi
+
+Nimani anglatadi: Bir necha yo'nalishlar ko'rsatkichi; turli manzillarga yo'llarni ko'rsatadi.
+
+Qayerda qo'llanadi: Chorrahalar oldida.
+
+Haydovchi uchun: Kerakli manzilga olib boruvchi yo'lni tanlang.

@@ -1,0 +1,7 @@
+🚦 4.1.2 — Harakatlanish o'ngga
+
+Nimani anglatadi: Faqat o'ngga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: Faqat o'ngga buriling.

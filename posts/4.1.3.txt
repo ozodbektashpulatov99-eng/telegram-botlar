@@ -1,0 +1,7 @@
+🚦 4.1.3 — Harakatlanish chapga
+
+Nimani anglatadi: Faqat chapga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: Faqat chapga buriling.

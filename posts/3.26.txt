@@ -1,0 +1,7 @@
+🚦 3.26 — Tovush moslamalaridan foydalanish taqiqlangan
+
+Nimani anglatadi: Tovush signallaridan foydalanish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Kasalxona, maktab va aholi punktlari yaqinida.
+
+Haydovchi uchun: Faqat xavfni oldini olish uchun kerak bo'lgandagina signal bering.

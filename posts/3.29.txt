@@ -1,0 +1,7 @@
+🚦 3.29 — Oyning toq kunlarida to'xtab turish taqiqlanadi
+
+Nimani anglatadi: Oyning toq kunlarida to'xtab turish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Yo'lning bir tomoni almashib to'xtab turish uchun ajratilgan joylarda.
+
+Haydovchi uchun: Oyning toq kuni bu tomonga mashina qo'ymang.

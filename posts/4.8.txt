@@ -1,0 +1,7 @@
+🚦 4.8 — Eng kam tezlik belgilangan yo'lning oxiri
+
+Nimani anglatadi: Eng kam tezlik talabi tugaganini bildiradi.
+
+Qayerda qo'llanadi: Eng kam tezlik belgilangan yo'l oxirida.
+
+Haydovchi uchun: Endi tezlikni yo'l sharoitiga qarab tanlashingiz mumkin.

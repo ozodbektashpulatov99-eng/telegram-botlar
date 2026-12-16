@@ -1,0 +1,7 @@
+🚦 5.28 — Kilometr belgisi
+
+Nimani anglatadi: Yo'lning kilometr belgisini ko'rsatadi.
+
+Qayerda qo'llanadi: Yo'l chetida, har kilometrda.
+
+Haydovchi uchun: Kilometr belgisiga qarab joylashuvingizni bilib turasiz.

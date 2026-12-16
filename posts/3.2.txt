@@ -1,0 +1,7 @@
+🚦 3.2 — Harakatlanish taqiqlangan
+
+Nimani anglatadi: Barcha transport vositalari uchun harakatlanish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Yo'l yopilgan joylarda, piyodalar zonasi oldida.
+
+Haydovchi uchun: Bu yo'ldan yurmang, boshqa yo'nalishni tanlang.

@@ -1,0 +1,7 @@
+🚦 3.18.1 — O'ngga burilish taqiqlanadi
+
+Nimani anglatadi: O'ngga burilish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: O'ngga burilish xavfli yoki mumkin bo'lmagan chorrahalarda.
+
+Haydovchi uchun: O'ngga burilmang, belgilangan boshqa yo'nalishdan yuring.

@@ -1,0 +1,7 @@
+🚦 4.2.2 — To'siqni chapdan chetlab o'tish
+
+Nimani anglatadi: To'siqni faqat chap tomondan aylanib o'tish kerakligini bildiradi.
+
+Qayerda qo'llanadi: Yo'l o'rtasidagi to'siq yoki orolcha oldida.
+
+Haydovchi uchun: To'siqdan chap tomondan o'ting.

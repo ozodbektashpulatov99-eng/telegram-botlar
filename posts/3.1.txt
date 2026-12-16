@@ -1,0 +1,7 @@
+🚦 3.1 — Kirish taqiqlangan
+
+Nimani anglatadi: Shu yo'nalishda kirish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'llarga teskari yo'nalishdan kirish joyida.
+
+Haydovchi uchun: Bu yo'lga kirmang, boshqa yo'ldan aylanib o'ting.

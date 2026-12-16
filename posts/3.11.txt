@@ -1,0 +1,7 @@
+🚦 3.11 — Vazn cheklangan
+
+Nimani anglatadi: Transport vositasining belgida ko'rsatilgan vazndan og'ir bo'lishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Ko'priklar va zaif yo'l uchastkalari oldida.
+
+Haydovchi uchun: Mashinangizning to'liq vazni belgidagi qiymatdan oshmasligi kerak.

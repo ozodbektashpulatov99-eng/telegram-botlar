@@ -1,0 +1,7 @@
+🚦 3.6 — Traktorlar harakatlanishi taqiqlangan
+
+Nimani anglatadi: Traktorlar va o'ziyurar mashinalarning harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Katta tezlikli yo'llar va shahar ko'chalari oldida.
+
+Haydovchi uchun: Traktor yoki o'ziyurar mashina bilan bu yo'lga kirmang.

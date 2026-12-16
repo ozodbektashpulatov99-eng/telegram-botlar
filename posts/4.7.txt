@@ -1,0 +1,7 @@
+🚦 4.7 — Eng kam tezlik
+
+Nimani anglatadi: Belgida ko'rsatilgan tezlikdan sekin yurish mumkin emasligini bildiradi.
+
+Qayerda qo'llanadi: Tezlikni pasaytirish xavfli bo'lgan yo'llarda.
+
+Haydovchi uchun: Tezligingiz belgida ko'rsatilgandan kam bo'lmasin.

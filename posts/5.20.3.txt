@@ -1,0 +1,7 @@
+🚦 5.20.3 — Harakatlanish tasviri
+
+Nimani anglatadi: Chorrahadagi harakatlanish tasvirini ko'rsatadi.
+
+Qayerda qo'llanadi: Murakkab chorrahalar oldida.
+
+Haydovchi uchun: Tasvirga qarab kerakli yo'nalish va bo'lakni tanlang.

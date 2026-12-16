@@ -1,0 +1,7 @@
+🚦 1.5 — Tramvay yo'li bilan kesishuv
+
+Nimani anglatadi: Oldinda yo'l tramvay yo'li bilan kesishishini ogohlantiradi.
+
+Qayerda qo'llanadi: Tramvay izlari kesib o'tadigan joydan oldin.
+
+Haydovchi uchun: Tramvay kelayotganiga e'tibor bering, tramvayga yo'l bering.

@@ -1,0 +1,7 @@
+🚦 5.6 — Bir tomonlama harakatlanish yo'lining oxiri
+
+Nimani anglatadi: Bir tomonlama harakatlanish yo'li tugaganini bildiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'l oxirida.
+
+Haydovchi uchun: Bundan keyin ikki tomonlama harakat bor, ehtiyot bo'ling.

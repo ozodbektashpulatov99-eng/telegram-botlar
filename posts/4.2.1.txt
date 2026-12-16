@@ -1,0 +1,7 @@
+🚦 4.2.1 — To'siqni o'ngdan chetlab o'tish
+
+Nimani anglatadi: To'siqni faqat o'ng tomondan aylanib o'tish kerakligini bildiradi.
+
+Qayerda qo'llanadi: Yo'l o'rtasidagi to'siq yoki orolcha oldida.
+
+Haydovchi uchun: To'siqdan o'ng tomondan o'ting.

@@ -1,0 +1,7 @@
+🚦 3.15 — Cheklangan uzunlik
+
+Nimani anglatadi: Belgida ko'rsatilgan uzunlikdan uzun transport vositalarining o'tishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Tor va burilishli yo'l qismlari oldida.
+
+Haydovchi uchun: Mashina va tirkama umumiy uzunligini tekshiring, uzun bo'lsa boshqa yo'ldan boring.

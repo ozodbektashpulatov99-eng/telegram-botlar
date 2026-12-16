@@ -1,0 +1,7 @@
+🚦 3.20 — Quvib o'tish taqiqlanadi
+
+Nimani anglatadi: Barcha transport vositalarini quvib o'tish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Ko'rinish cheklangan va xavfli yo'l qismlarida.
+
+Haydovchi uchun: Quvib o'tmang, o'z bo'lagingizda qoling.

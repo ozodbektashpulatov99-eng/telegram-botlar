@@ -1,0 +1,7 @@
+🚦 7.7 — Yurgizgichni ishlatmasdan to'xtab turish joyi
+
+Nimani anglatadi: Dvigatelni o'chirmasdan (yurgizgichni ishlatmasdan) to'xtab turish joyi ekanini ko'rsatadi.
+
+Qayerda qo'llanadi: To'xtab turish belgisi tagida.
+
+Haydovchi uchun: Joyni ko'rsatilgan tartibda ishlating.

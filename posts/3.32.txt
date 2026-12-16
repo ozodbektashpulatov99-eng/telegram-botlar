@@ -1,0 +1,7 @@
+🚦 3.32 — Xavfli yuklarga ega transport vositalarining harakati taqiqlangan
+
+Nimani anglatadi: Xavfli yuk tashiydigan transport vositalarining harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Aholi punktlari, tonnel va ko'priklar oldida.
+
+Haydovchi uchun: Xavfli yuk tashisangiz, boshqa yo'ldan boring.

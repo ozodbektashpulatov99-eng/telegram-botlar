@@ -1,0 +1,7 @@
+🚦 5.15 — To'xtab turish joyi
+
+Nimani anglatadi: To'xtab turish joyi borligini bildiradi.
+
+Qayerda qo'llanadi: Mashina qo'yish uchun ajratilgan joylar oldida.
+
+Haydovchi uchun: Mashinani belgilangan joyda qo'ying.

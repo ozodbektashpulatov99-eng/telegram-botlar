@@ -1,0 +1,7 @@
+🚦 1.17 — Tosh otilish xavfi
+
+Nimani anglatadi: Oldinda g'ildirak ostidan tosh va shag'al otilishi mumkin ekanini ogohlantiradi.
+
+Qayerda qo'llanadi: Yangi yotqizilgan yoki shag'alli qoplamali yo'l qismlari oldida.
+
+Haydovchi uchun: Oldingi mashinadan masofani oshiring, tezlikni kamaytiring.

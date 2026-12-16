@@ -1,0 +1,7 @@
+🚦 1.10 — Sohilga chiqish
+
+Nimani anglatadi: Yo'l suv bo'yiga chiqib, tugab qolishini ogohlantiradi.
+
+Qayerda qo'llanadi: Daryo, kanal yoki ko'l bo'yiga chiqadigan yo'l qismlari oldida.
+
+Haydovchi uchun: Ehtiyot bo'ling, tezlikni pasaytiring, suvga yaqin joyda keskin manevr qilmang.

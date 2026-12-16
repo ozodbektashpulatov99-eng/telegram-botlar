@@ -1,0 +1,7 @@
+🚦 4.1.6 — Harakatlanish o'ngga yoki chapga
+
+Nimani anglatadi: O'ngga yoki chapga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: To'g'riga yurish mumkin emas.

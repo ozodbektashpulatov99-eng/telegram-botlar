@@ -1,0 +1,7 @@
+🚦 1.28 — Pastlab uchuvchi samolyotlar
+
+Nimani anglatadi: Oldinda samolyotlar past balandlikda uchishi mumkin ekanini ogohlantiradi.
+
+Qayerda qo'llanadi: Aeroportlar yaqinidagi yo'llarda.
+
+Haydovchi uchun: Kutilmagan shovqin va soyadan cho'chimang, rulni ishonch bilan boshqaring.

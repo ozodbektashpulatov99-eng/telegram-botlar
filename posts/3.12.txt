@@ -1,0 +1,7 @@
+🚦 3.12 — O'qqa tushadigan og'irlik cheklangan
+
+Nimani anglatadi: Transport vositasining bir o'qiga tushadigan og'irlik belgidagi qiymatdan oshmasligi kerakligini bildiradi.
+
+Qayerda qo'llanadi: Ko'priklar va zaif yo'l qoplamali uchastkalar oldida.
+
+Haydovchi uchun: Yuk ortilgan mashinada o'q og'irligini tekshiring, oshib ketsa bu yo'ldan yurmang.

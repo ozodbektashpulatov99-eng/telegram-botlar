@@ -1,0 +1,7 @@
+🚦 5.18 — Tavsiya etilgan tezlik
+
+Nimani anglatadi: Yo'lning shu qismida tavsiya etilgan tezlikni ko'rsatadi.
+
+Qayerda qo'llanadi: Xavfli yoki ehtiyotkorlik talab qiladigan yo'l qismlarida.
+
+Haydovchi uchun: Belgidagi tezlikdan oshmaslikka harakat qiling.

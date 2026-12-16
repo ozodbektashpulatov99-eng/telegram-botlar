@@ -1,0 +1,7 @@
+🚦 2.3.2 — Ikkinchi darajali yo'l bilan tutashuv o'ngdan
+
+Nimani anglatadi: Asosiy yo'lga ikkinchi darajali yo'l o'ng tomondan tutashishini bildiradi.
+
+Qayerda qo'llanadi: Asosiy yo'lda, o'ng tomondan tutashuv oldida.
+
+Haydovchi uchun: Asosiy yo'lda ustunlikdan foydalaning, o'ngdan chiqayotgan transportga e'tibor bering.

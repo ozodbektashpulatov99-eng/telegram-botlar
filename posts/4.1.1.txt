@@ -1,0 +1,7 @@
+🚦 4.1.1 — Harakatlanish to'g'riga
+
+Nimani anglatadi: Faqat to'g'riga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: Faqat to'g'riga yuring, burilmang.

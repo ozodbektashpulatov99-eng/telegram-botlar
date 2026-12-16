@@ -1,0 +1,7 @@
+🚦 3.5 — Mototsikllar harakatlanishi taqiqlangan
+
+Nimani anglatadi: Mototsikllarning harakatlanishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Mototsikl yurishi mumkin bo'lmagan yo'llar oldida.
+
+Haydovchi uchun: Mototsikl haydovchilari bu yo'ldan o'tmasligi kerak.

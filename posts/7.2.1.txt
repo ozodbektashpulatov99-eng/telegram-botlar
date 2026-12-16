@@ -1,0 +1,7 @@
+🚦 7.2.1 — Ta'sir oralig'i
+
+Nimani anglatadi: Asosiy belgining ta'sir oralig'ini ko'rsatadi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Belgidagi masofa davomida cheklovga amal qiling.

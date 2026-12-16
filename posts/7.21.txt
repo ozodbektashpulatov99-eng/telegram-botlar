@@ -1,0 +1,7 @@
+🚦 7.21 — Evakuator ishlamoqda
+
+Nimani anglatadi: Evakuator ishlayotganini bildiradi.
+
+Qayerda qo'llanadi: To'xtab turish taqiqlangan joylarda.
+
+Haydovchi uchun: Taqiqlangan joyda mashinani qoldirmang, evakuator olib ketishi mumkin.

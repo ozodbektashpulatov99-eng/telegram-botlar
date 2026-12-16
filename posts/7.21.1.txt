@@ -1,0 +1,7 @@
+🚦 7.21.1 — Marshrutli transport vositasi turi
+
+Nimani anglatadi: Belgi marshrutli transport vositasi (metro bilan bog'liq) uchun ekanini bildiradi.
+
+Qayerda qo'llanadi: Jamoat transporti belgilari tagida.
+
+Haydovchi uchun: Belgi talabiga amal qiling.

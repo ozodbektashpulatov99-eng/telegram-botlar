@@ -1,0 +1,7 @@
+🚦 5.35 — Reversiv harakatlanish
+
+Nimani anglatadi: Reversiv harakatlanish (yo'nalishi almashib turadigan yo'l) boshlanishini bildiradi.
+
+Qayerda qo'llanadi: Reversiv harakatli yo'llar boshlanishida.
+
+Haydovchi uchun: Svetofor ko'rsatgan yo'nalish bo'yicha yuring.

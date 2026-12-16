@@ -1,0 +1,7 @@
+🚦 5.9 — Belgilangan yo'nalishli transport vositalari uchun bo'lak
+
+Nimani anglatadi: Belgilangan yo'nalishli transport vositalari (masalan, avtobus) uchun alohida bo'lak borligini bildiradi.
+
+Qayerda qo'llanadi: Jamoat transporti bo'lagi ajratilgan yo'llarda.
+
+Haydovchi uchun: Bu bo'lakka oddiy transport bilan chiqmang.

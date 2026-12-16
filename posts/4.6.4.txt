@@ -1,0 +1,7 @@
+🚦 4.6.4 — Ajratilgan piyoda va velosiped harakatlanish yo'lining oxiri
+
+Nimani anglatadi: Ajratilgan piyoda va velosiped yo'li tugaganini bildiradi.
+
+Qayerda qo'llanadi: Ajratilgan piyoda-velosiped yo'lkasi tugaydigan joyda.
+
+Haydovchi uchun: Yo'l tugadi, umumiy yo'l qoidalariga amal qiling.

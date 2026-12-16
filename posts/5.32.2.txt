@@ -1,0 +1,7 @@
+🚦 5.32.2 — Chetlab o'tish yo'nalishi
+
+Nimani anglatadi: Chetlab o'tish yo'nalishini ko'rsatadi; o'ngga.
+
+Qayerda qo'llanadi: Yo'l yopilgan joylarda.
+
+Haydovchi uchun: Ko'rsatilgan yo'nalish bo'yicha chetlab o'ting.

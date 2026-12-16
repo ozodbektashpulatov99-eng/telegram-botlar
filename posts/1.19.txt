@@ -1,0 +1,7 @@
+🚦 1.19 — Ikki tomonlama harakatlanish
+
+Nimani anglatadi: Oldinda ikki tomonlama (qarama-qarshi) harakat boshlanishini ogohlantiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'ldan ikki tomonlama yo'lga o'tish joyida.
+
+Haydovchi uchun: O'z bo'lagingizdan chiqmang, ro'paradan transport kelishini kuting.

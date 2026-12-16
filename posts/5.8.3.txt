@@ -1,0 +1,7 @@
+🚦 5.8.3 — Bo'lakning boshlanishi
+
+Nimani anglatadi: Qo'shimcha bo'lak boshlanishini bildiradi.
+
+Qayerda qo'llanadi: Yo'l kengayadigan joylarda.
+
+Haydovchi uchun: Yangi bo'lakdan foydalanish uchun xavfsiz o'ting.

@@ -1,0 +1,7 @@
+🚦 3.28 — To'xtab turish taqiqlangan
+
+Nimani anglatadi: To'xtab turish taqiqlanishini bildiradi; qisqa to'xtash mumkin.
+
+Qayerda qo'llanadi: To'xtab turish xalaqit beradigan yo'l qismlarida.
+
+Haydovchi uchun: Mashinani qo'yib ketmang, faqat yo'lovchi tushirish uchun qisqa to'xtash mumkin.

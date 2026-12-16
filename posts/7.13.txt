@@ -1,0 +1,7 @@
+🚦 7.13 — Asosiy yo'lning yo'nalishi
+
+Nimani anglatadi: Asosiy yo'lning yo'nalishini ko'rsatadi.
+
+Qayerda qo'llanadi: Murakkab chorrahalarda, ustunlik belgisi tagida.
+
+Haydovchi uchun: Asosiy yo'l qayerda ekanini aniqlab, shunga qarab ustunlikni belgilang.

@@ -1,0 +1,7 @@
+🚦 5.20.2 — Yo'nalishlarning dastlabki ko'rsatkichi
+
+Nimani anglatadi: Chorrahadan oldin yo'nalishlarning dastlabki ko'rsatkichini beradi.
+
+Qayerda qo'llanadi: Katta chorrahalar oldida.
+
+Haydovchi uchun: Kerakli yo'nalishni oldindan tanlang.

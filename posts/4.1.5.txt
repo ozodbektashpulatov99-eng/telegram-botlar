@@ -1,0 +1,7 @@
+🚦 4.1.5 — Harakatlanish to'g'riga yoki chapga
+
+Nimani anglatadi: To'g'riga yoki chapga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: O'ngga burilish mumkin emas.

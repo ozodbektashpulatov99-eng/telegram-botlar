@@ -1,0 +1,7 @@
+🚦 4.2.3 — To'siqni o'ngdan yoki chapdan chetlab o'tish
+
+Nimani anglatadi: To'siqni ikki tomondan, o'ngdan ham chapdan ham aylanib o'tishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Yo'l o'rtasidagi to'siq yoki orolcha oldida.
+
+Haydovchi uchun: To'siqdan istalgan tomondan o'tishingiz mumkin.

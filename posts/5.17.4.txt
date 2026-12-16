@@ -1,0 +1,7 @@
+🚦 5.17.4 — Piyodalarning yer ustidan o'tish joyi
+
+Nimani anglatadi: Piyodalar yer ustidan o'tadigan joyni ko'rsatadi.
+
+Qayerda qo'llanadi: Yer usti ko'priklari kirishida.
+
+Haydovchi uchun: Piyodalar ko'prikdan o'tishi mumkin, yo'lda tinch yuring.

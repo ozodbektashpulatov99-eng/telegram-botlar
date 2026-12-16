@@ -1,0 +1,7 @@
+🚦 1.8 — Svetofor tartibga soladi
+
+Nimani anglatadi: Oldinda svetofor bilan boshqariladigan chorraha yoki yo'l qismi borligini bildiradi.
+
+Qayerda qo'llanadi: Svetofor kutilmaganda uchrashi mumkin bo'lgan joylarda, masalan piyodalar o'tish joyi oldida.
+
+Haydovchi uchun: Svetofor signalini kuzating, kerak bo'lsa to'xtashga tayyor turing.

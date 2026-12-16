@@ -1,0 +1,7 @@
+🚦 3.22 — Yuk avtomobillarida quvib o'tish taqiqlangan
+
+Nimani anglatadi: Yuk avtomobillarining quvib o'tishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Yuk mashinalari uchun xavfli yo'l qismlarida.
+
+Haydovchi uchun: Yuk avtomobili haydovchisi quvib o'tmasligi kerak.

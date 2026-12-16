@@ -1,0 +1,7 @@
+🚦 5.17.2 — Piyodalarning yer ostidan o'tish joyi
+
+Nimani anglatadi: Piyodalar yer ostidan o'tadigan joyni ko'rsatadi.
+
+Qayerda qo'llanadi: Yer osti o'tish joylari kirishida.
+
+Haydovchi uchun: Piyodalar shu yerdan o'tishi mumkin, yo'lda tinch yuring.

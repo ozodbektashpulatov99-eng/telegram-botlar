@@ -1,0 +1,7 @@
+🚦 5.5 — Bir tomonlama harakatlanish yo'li
+
+Nimani anglatadi: Bu yo'lda faqat bir tomonlama harakat borligini bildiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'l boshlanishida.
+
+Haydovchi uchun: Faqat ko'rsatilgan yo'nalishda yuring.

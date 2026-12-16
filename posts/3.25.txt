@@ -1,0 +1,7 @@
+🚦 3.25 — Yuqori tezlik cheklangan hududning oxiri
+
+Nimani anglatadi: Tezlik cheklangan hududning tugaganini bildiradi.
+
+Qayerda qo'llanadi: Tezlik cheklovi tugaydigan yo'l qismida.
+
+Haydovchi uchun: Belgilangan umumiy tezlik cheklovlariga amal qiling.

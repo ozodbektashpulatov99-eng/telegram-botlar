@@ -1,0 +1,7 @@
+🚦 4.6 — Piyodalar yo'lkasi
+
+Nimani anglatadi: Piyodalar uchun alohida yo'lka borligini bildiradi.
+
+Qayerda qo'llanadi: Piyodalar yo'lkalari boshlanishida.
+
+Haydovchi uchun: Piyodalar yo'lkasiga mashina bilan chiqmang.

@@ -1,0 +1,7 @@
+🚦 4.6.1 — Piyoda va velosipedlar birgalikda harakatlanish yo'li
+
+Nimani anglatadi: Piyoda va velosipedchilar birgalikda harakatlanadigan yo'l borligini bildiradi.
+
+Qayerda qo'llanadi: Umumiy piyoda-velosiped yo'lkalarida.
+
+Haydovchi uchun: Boshqa transport bu yo'lga chiqmasin, uchrashganda ehtiyot bo'ling.

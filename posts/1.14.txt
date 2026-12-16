@@ -1,0 +1,7 @@
+🚦 1.14 — Tik balandlik
+
+Nimani anglatadi: Oldinda tik ko'tarilish borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Tik ko'tarilish boshlanishidan oldin.
+
+Haydovchi uchun: Mos uzatmani tanlang, ko'tarilishda to'xtab qolmaslik uchun oldindan tayyorlaning.

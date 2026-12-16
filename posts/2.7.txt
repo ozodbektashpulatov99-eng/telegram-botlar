@@ -1,0 +1,7 @@
+🚦 2.7 — Ro'paradagi harakatlanishga nisbatan imtiyoz
+
+Nimani anglatadi: Tor yo'l qismida ro'paradan kelayotgan transportga nisbatan ustunlik ro'paradagi haydovchida ekanini bildiradi.
+
+Qayerda qo'llanadi: Tor yo'l qismidan oldin.
+
+Haydovchi uchun: Ro'paradan kelayotgan transportga yo'l bering, zarur bo'lsa to'xtang.

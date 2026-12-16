@@ -1,0 +1,7 @@
+🚦 5.29.1 — Yo'l raqami
+
+Nimani anglatadi: Yo'l raqamini ko'rsatadi.
+
+Qayerda qo'llanadi: Davlat yo'llari chetida.
+
+Haydovchi uchun: Yo'l raqamiga qarab marshrutingizni tekshirib boring.

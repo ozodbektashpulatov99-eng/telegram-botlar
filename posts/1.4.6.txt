@@ -1,0 +1,7 @@
+🚦 1.4.6 — Temir yo'l kesishmasining yaqinligi haqida ogohlantirish
+
+Nimani anglatadi: Temir yo'l kesishmasi yaqinlashayotganini bildiradi; belgidagi qizil chiziqlar kesishmagacha qolgan masofani ko'rsatadi.
+
+Qayerda qo'llanadi: Temir yo'l kesishmasidan oldin, yo'lning o'ng tomonida.
+
+Haydovchi uchun: Tezlikni kamaytiring, poyezd kelmayotganiga ishonch hosil qiling.

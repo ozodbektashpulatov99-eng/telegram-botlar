@@ -1,0 +1,7 @@
+🚦 7.1.4 — Manzilgacha bo'lgan masofa
+
+Nimani anglatadi: Belgi ta'sir qiladigan manzilgacha bo'lgan masofani ko'rsatadi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Belgidagi masofaga e'tibor bering.

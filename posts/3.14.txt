@@ -1,0 +1,7 @@
+🚦 3.14 — Cheklangan kenglik
+
+Nimani anglatadi: Belgida ko'rsatilgan kenglikdan keng transport vositalarining o'tishi taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Tor ko'priklar va darvozalar oldida.
+
+Haydovchi uchun: Mashina va yuk kengligini tekshiring, keng bo'lsa boshqa yo'ldan aylaning.

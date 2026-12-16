@@ -1,0 +1,7 @@
+🚦 3.19 — Qayrilish taqiqlanadi
+
+Nimani anglatadi: Qayrilib teskari yo'nalishga o'tish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Qayrilish xavfli bo'lgan yo'l qismlarida.
+
+Haydovchi uchun: Bu joyda qayrilmang, qayrilish ruxsat etilgan joyni toping.

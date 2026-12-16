@@ -1,0 +1,7 @@
+🚦 5.7.2 — Bir tomonlama harakatlanish yo'liga chiqish (chapga)
+
+Nimani anglatadi: Bir tomonlama yo'lga chapdan chiqilishini bildiradi.
+
+Qayerda qo'llanadi: Bir tomonlama yo'lga kirish joyida.
+
+Haydovchi uchun: Ko'rsatilgan yo'nalishda yuring.

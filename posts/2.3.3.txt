@@ -1,0 +1,7 @@
+🚦 2.3.3 — Ikkinchi darajali yo'l bilan tutashuv chapdan
+
+Nimani anglatadi: Asosiy yo'lga ikkinchi darajali yo'l chap tomondan tutashishini bildiradi.
+
+Qayerda qo'llanadi: Asosiy yo'lda, chap tomondan tutashuv oldida.
+
+Haydovchi uchun: Asosiy yo'lda ustunlikdan foydalaning, chapdan chiqayotgan transportga e'tibor bering.

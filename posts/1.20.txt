@@ -1,0 +1,7 @@
+🚦 1.20 — Piyodalar o'tish joyi
+
+Nimani anglatadi: Oldinda piyodalar o'tish joyi borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Belgilangan piyodalar o'tish joyidan oldin.
+
+Haydovchi uchun: Tezlikni kamaytiring, piyodalarga yo'l bering.

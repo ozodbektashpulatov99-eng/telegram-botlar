@@ -1,0 +1,7 @@
+🚦 5.11.2 — Qayirilish oralig'i
+
+Nimani anglatadi: Qayrilish joyigacha bo'lgan oraliqni ko'rsatadi.
+
+Qayerda qo'llanadi: Qayrilish joyidan oldin.
+
+Haydovchi uchun: Qayrilish uchun oldindan tayyorlaning.

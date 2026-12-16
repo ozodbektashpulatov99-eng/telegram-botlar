@@ -1,0 +1,7 @@
+🚦 5.8.9 — Bo'laklar soni
+
+Nimani anglatadi: Yo'ldagi bo'laklar sonini ko'rsatadi.
+
+Qayerda qo'llanadi: Bo'laklar soni o'zgaradigan yo'l qismlarida.
+
+Haydovchi uchun: Kerakli bo'lakka oldindan o'ting.

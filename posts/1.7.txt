@@ -1,0 +1,7 @@
+🚦 1.7 — Aylanma harakatlanish bilan kesishuv
+
+Nimani anglatadi: Oldinda aylanma harakatlanishli chorraha borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Aylanma (doira) chorrahalar oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring va aylanma yo'ldagi transportga yo'l bering.

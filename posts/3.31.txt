@@ -1,0 +1,7 @@
+🚦 3.31 — Barcha cheklovlarning oxiri
+
+Nimani anglatadi: Barcha qo'yilgan cheklovlar tugaganini bildiradi.
+
+Qayerda qo'llanadi: Bir nechta taqiqlovchi belgilar ta'siri tugaydigan joyda.
+
+Haydovchi uchun: Bundan keyin umumiy yo'l qoidalariga amal qiling.

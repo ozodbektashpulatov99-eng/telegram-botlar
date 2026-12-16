@@ -1,0 +1,7 @@
+🚦 5.8.5 — Bo'lak oxiri
+
+Nimani anglatadi: Bo'lak tugashini bildiradi.
+
+Qayerda qo'llanadi: Qo'shimcha bo'lak tugaydigan joylarda.
+
+Haydovchi uchun: Qolgan bo'lakka o'ting, boshqa transportga yo'l bering.

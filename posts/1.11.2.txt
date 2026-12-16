@@ -1,0 +1,7 @@
+🚦 1.11.2 — Xavfli burilish
+
+Nimani anglatadi: Yo'lda chapga burilish borligini ogohlantiradi.
+
+Qayerda qo'llanadi: Xavfli burilishlar oldida.
+
+Haydovchi uchun: Burilishgacha tezlikni kamaytiring, burilishda quvib o'tmang.

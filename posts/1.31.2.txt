@@ -1,0 +1,7 @@
+🚦 1.31.2 — Burilishning yo'nalishi
+
+Nimani anglatadi: Yo'lning burilish yo'nalishini ko'rsatadi; yo'l chapga buriladi.
+
+Qayerda qo'llanadi: Xavfli burilish yoki keskin burilgan yo'l qismida.
+
+Haydovchi uchun: Tezlikni kamaytiring va ko'rsatilgan yo'nalishga ehtiyot bo'lib buriling.

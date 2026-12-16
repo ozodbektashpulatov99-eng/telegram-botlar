@@ -1,0 +1,7 @@
+🚦 2.3.1 — Ikkinchi darajali yo'l bilan kesishuv
+
+Nimani anglatadi: Oldinda ikkinchi darajali yo'l asosiy yo'lni kesib o'tishini bildiradi.
+
+Qayerda qo'llanadi: Asosiy yo'lda, chorraha oldida.
+
+Haydovchi uchun: Asosiy yo'lda ketayotganda ustunlik sizda, lekin chorrahada ehtiyot bo'ling.

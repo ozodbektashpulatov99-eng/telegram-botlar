@@ -1,0 +1,7 @@
+🚦 7.5.3 — Hafta kunlari
+
+Nimani anglatadi: Asosiy belgi hafta kunlari amal qilishini bildiradi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Ko'rsatilgan kunlarda belgi talabiga amal qiling.

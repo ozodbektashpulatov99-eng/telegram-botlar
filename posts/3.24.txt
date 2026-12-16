@@ -1,0 +1,7 @@
+🚦 3.24 — Yuqori tezlik cheklangan
+
+Nimani anglatadi: Belgida ko'rsatilgan tezlikdan yuqori tezlikda yurish taqiqlanishini bildiradi.
+
+Qayerda qo'llanadi: Xavfli yoki tezlik cheklangan yo'l qismlarida.
+
+Haydovchi uchun: Tezlikni belgidagi qiymatdan oshirmang.

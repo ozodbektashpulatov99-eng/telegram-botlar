@@ -1,0 +1,7 @@
+🚦 5.36 — Reversiv harakatlanish oxiri
+
+Nimani anglatadi: Reversiv harakatlanish tugaganini bildiradi.
+
+Qayerda qo'llanadi: Reversiv yo'l oxirida.
+
+Haydovchi uchun: Endi oddiy yo'l qoidalariga amal qiling.

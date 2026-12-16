@@ -1,0 +1,7 @@
+🚦 1.15 — Sirpanchiq yo'l
+
+Nimani anglatadi: Yo'lning sirpanchiq bo'lishi mumkin ekanini ogohlantiradi.
+
+Qayerda qo'llanadi: Namlik, muz yoki loy bo'lishi mumkin bo'lgan yo'l qismlari oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, keskin tormoz va burilishdan saqlaning.

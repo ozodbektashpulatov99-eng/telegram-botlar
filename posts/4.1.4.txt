@@ -1,0 +1,7 @@
+🚦 4.1.4 — Harakatlanish to'g'riga yoki o'ngga
+
+Nimani anglatadi: To'g'riga yoki o'ngga harakatlanishga ruxsat berilishini bildiradi.
+
+Qayerda qo'llanadi: Chorrahalar oldida va bo'laklar ustida.
+
+Haydovchi uchun: Chapga burilish va qayrilish mumkin emas.

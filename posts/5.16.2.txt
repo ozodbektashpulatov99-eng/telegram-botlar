@@ -1,0 +1,7 @@
+🚦 5.16.2 — Piyodalar o'tish joyi
+
+Nimani anglatadi: Piyodalar o'tish joyi borligini bildiradi.
+
+Qayerda qo'llanadi: Piyodalar o'tish joyidan oldin yoki o'sha joyda.
+
+Haydovchi uchun: Tezlikni kamaytiring va piyodalarga yo'l bering.

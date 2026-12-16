@@ -1,0 +1,7 @@
+🚦 7.6.1 — Transport vositasini to'xtab turish joyiga qo'yish usuli
+
+Nimani anglatadi: Transport vositasini to'xtab turish joyiga qo'yish usulini ko'rsatadi.
+
+Qayerda qo'llanadi: To'xtab turish joyi belgisi tagida.
+
+Haydovchi uchun: Mashinani belgidagi usulda qo'ying.

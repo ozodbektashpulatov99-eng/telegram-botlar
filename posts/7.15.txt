@@ -1,0 +1,7 @@
+🚦 7.15 — Ko'zi ojiz piyodalar
+
+Nimani anglatadi: Ko'zi ojiz piyodalar o'tishi mumkin ekanini bildiradi.
+
+Qayerda qo'llanadi: Piyodalar o'tish joyi belgisi tagida.
+
+Haydovchi uchun: Ko'zi ojiz piyodalarga yo'l bering, tezlikni kamaytiring.

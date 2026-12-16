@@ -1,0 +1,7 @@
+🚦 7.16 — Nam qoplama
+
+Nimani anglatadi: Yo'l qoplamasi nam bo'lganda belgi amal qilishini bildiradi.
+
+Qayerda qo'llanadi: Asosiy belgi tagida.
+
+Haydovchi uchun: Yo'l nam bo'lsa, belgi talabiga amal qiling.

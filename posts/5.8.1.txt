@@ -1,0 +1,7 @@
+🚦 5.8.1 — Bo'laklar bo'yicha harakatlanish yo'nalishi
+
+Nimani anglatadi: Har bir bo'lak bo'yicha harakatlanish yo'nalishini ko'rsatadi.
+
+Qayerda qo'llanadi: Chorrahaga yaqinlashishda, bir necha bo'lakli yo'llarda.
+
+Haydovchi uchun: Burilmoqchi bo'lgan yo'nalishingizga mos bo'lakka oldindan o'ting.

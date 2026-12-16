@@ -1,0 +1,7 @@
+🚦 7.21.3 — Marshrutli transport vositasi turi
+
+Nimani anglatadi: Belgi marshrutli transport vositasi (tramvay) uchun ekanini bildiradi.
+
+Qayerda qo'llanadi: Jamoat transporti belgilari tagida.
+
+Haydovchi uchun: Belgi talabiga amal qiling.

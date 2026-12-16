@@ -1,0 +1,7 @@
+🚦 4.3 — Aylanma harakatlanish
+
+Nimani anglatadi: Aylanma harakatlanish tartibi borligini bildiradi.
+
+Qayerda qo'llanadi: Aylanma chorrahaga kirish joyida.
+
+Haydovchi uchun: Aylanma harakat yo'nalishida yuring va unda ketayotgan transportga yo'l bering.

@@ -1,0 +1,7 @@
+🚦 1.18.3 — Yo'lning torayishi
+
+Nimani anglatadi: Yo'l chap tomondan torayishini ogohlantiradi.
+
+Qayerda qo'llanadi: Chap tomondan torayadigan yo'l qismi oldida.
+
+Haydovchi uchun: Tezlikni kamaytiring, boshqa transport bilan bo'laklarni to'g'ri taqsimlang.
