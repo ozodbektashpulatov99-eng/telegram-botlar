@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -94,13 +95,16 @@ SCHEMA = {
 
 def pick_image(page):
     """Sahifadan Telegramga mos rasm havolasini tanlaydi (bo'lmasa bo'sh qator)."""
+    def path(img):  # havoladagi ?utm_... qismisiz yo'l
+        return (img or {}).get("source", "").split("?")[0]
+
     original, thumb = page.get("originalimage"), page.get("thumbnail")
-    if original and re.search(r"\.(jpe?g|png|webp)$", original.get("source", ""), re.I):
+    if original and re.search(r"\.(jpe?g|png|webp)$", path(original), re.I):
         if original.get("width", 99999) <= 1600:
             return original["source"]
         if thumb:
             return re.sub(r"/\d+px-", "/960px-", thumb["source"], count=1)
-    if thumb and re.search(r"\.svg", thumb.get("source", ""), re.I):
+    if thumb and re.search(r"\.(svg|jpe?g|png|webp)", path(thumb), re.I):
         return re.sub(r"/\d+px-", "/960px-", thumb["source"], count=1)
     return ""
 
@@ -156,6 +160,7 @@ def main():
         for key, yozuv in sorted(royxat.items(), key=lambda kv: (kv[0] < "07", kv[0])):
             img = wiki_rasm(yozuv.get("rasm", ""))
             print(f"{key} | {yozuv.get('rasm', '')} | {img or 'RASM YOQ'}")
+            time.sleep(2)  # Vikipediya so'rovlar chegarasi
         return
 
     yozuv = royxat.get(f"{today:%m-%d}")
