@@ -41,17 +41,26 @@ def royxat_post_matni(day, yozuv):
 
 
 def wiki_rasm(sarlavha):
-    """Ingliz Vikipediyasidagi maqolaning asosiy rasmi havolasi (bo'lmasa bo'sh qator)."""
-    if not sarlavha:
-        return ""
+    """Rasm havolasi: ro'yxatda tayyor havola bo'lsa o'zi, aks holda ingliz
+    Vikipediyasidagi shu nomli maqolaning asosiy rasmi (bo'lmasa bo'sh qator)."""
+    if not sarlavha or sarlavha.startswith("https://"):
+        return sarlavha or ""
     url = ("https://en.wikipedia.org/api/rest_v1/page/summary/"
            + urllib.parse.quote(sarlavha.replace(" ", "_"), safe=""))
-    try:
-        _, _, raw = http_request(url, timeout=30, retries=1)
-        return pick_image(json.loads(raw))
-    except (HttpError, ValueError) as e:
-        print(f"Rasm topilmadi ({sarlavha}): {e}")
-        return ""
+    for urinish in range(3):
+        try:
+            _, _, raw = http_request(url, timeout=30, retries=1)
+            return pick_image(json.loads(raw))
+        except HttpError as e:
+            if e.status == 429 and urinish < 2:
+                time.sleep(10)
+                continue
+            print(f"Rasm topilmadi ({sarlavha}): {e}")
+            return ""
+        except ValueError as e:
+            print(f"Rasm topilmadi ({sarlavha}): {e}")
+            return ""
+    return ""
 
 
 def yubor(chat_id, thread_id, post, img):
@@ -161,8 +170,9 @@ def main():
     if env("HAMMASI", "0") == "1":  # sinov: ro'yxatdagi barcha kunlar va rasmlarini ko'rsatish
         for key, yozuv in sorted(royxat.items(), key=lambda kv: (kv[0] < "07", kv[0])):
             img = wiki_rasm(yozuv.get("rasm", ""))
-            print(f"{key} | {yozuv.get('rasm', '')} | {img or 'RASM YOQ'}")
-            time.sleep(2)  # Vikipediya so'rovlar chegarasi
+            print(f"{key} | {img or 'RASM YOQ'}")
+            if not yozuv.get("rasm", "").startswith("https://"):
+                time.sleep(2)  # Vikipediya so'rovlar chegarasi
         return
 
     yozuv = royxat.get(f"{today:%m-%d}")
