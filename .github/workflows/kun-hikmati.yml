@@ -1,9 +1,9 @@
 name: Kun hikmati
 
 on:
-  schedule:
-    # Toshkent vaqti = UTC+5. 04:00 UTC = 09:00.
-    - cron: "0 4 * * *"
+  # schedule:
+  #   # Toshkent vaqti = UTC+5. 04:00 UTC = 09:00.
+  #   - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

@@ -1,9 +1,9 @@
 name: Kunlik qoida
 
 on:
-  schedule:
-    # Toshkent vaqti = UTC+5. 05:05 UTC = 10:05.
-    - cron: "5 5 * * *"
+  # schedule:
+  #   # Toshkent vaqti = UTC+5. 05:05 UTC = 10:05.
+  #   - cron: "5 5 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

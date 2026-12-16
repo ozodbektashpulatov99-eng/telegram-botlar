@@ -1,9 +1,9 @@
 name: Yo'l belgisi posti
 
 on:
-  schedule:
-    # Toshkent vaqti = UTC+5. 03:05 UTC = 08:05, 15:05 UTC = 20:05.
-    - cron: "5 3,15 * * *"
+  # schedule:
+  #   # Toshkent vaqti = UTC+5. 03:05 UTC = 08:05, 15:05 UTC = 20:05.
+  #   - cron: "5 3,15 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
