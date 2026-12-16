@@ -100,6 +100,8 @@ def pick_image(page):
 
     original, thumb = page.get("originalimage"), page.get("thumbnail")
     if original and re.search(r"\.(jpe?g|png|webp)$", path(original), re.I):
+        if original.get("width", 99999) < 600 and "/thumb/" in original["source"]:
+            return re.sub(r"/\d+px-", "/960px-", original["source"], count=1)
         if original.get("width", 99999) <= 1600:
             return original["source"]
         if thumb:
