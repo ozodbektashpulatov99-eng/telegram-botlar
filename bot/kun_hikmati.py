@@ -1,5 +1,7 @@
 """Kun hikmati: bugungi sana va shu sanada ro'y bergan tarixiy voqea yoki bayram.
 
+Avval data/kun_tarixi.json ro'yxatidan bugungi sana yozuvi olinadi ("sana - nom" va izoh),
+AI ishlatilmaydi. Ro'yxatda bugun uchun yozuv bo'lmasa, quyidagi zaxira usul ishlaydi:
 Vikipediyaning "On this day" ma'lumotidan nomzodlar olinadi (haqiqiy manba,
 shuning uchun AI voqeani o'zi uydirmaydi). Gemini bittasini tanlab, o'zbekcha post yozadi.
 Tanlangan voqeaning rasmi bor bo'lsa, rasm bilan, bo'lmasa oddiy matn bilan yuboriladi.
@@ -13,6 +15,29 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import (GeminiError, HttpError, TelegramError, env, gemini_generate,  # noqa: E402
                     http_request, now_tashkent, sana_uzbekcha, send_message,
                     send_photo, trim_caption)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIST_JSON = os.path.join(ROOT, "data", "kun_tarixi.json")
+
+DEFAULT_CHAT_ID = "-1002475433505"
+DEFAULT_THREAD_ID = "93"           # "Kun hikmati" mavzusi
+DEFAULT_SINOV_CHAT_ID = "-1004476943709"  # bot sinov guruhi
+
+
+def royxatdan_post(today):
+    """data/kun_tarixi.json da bugungi sana bo'lsa, tayyor post matnini qaytaradi."""
+    try:
+        with open(LIST_JSON, encoding="utf-8") as f:
+            royxat = json.load(f)
+    except (OSError, ValueError):
+        return ""
+    yozuv = royxat.get(f"{today:%m-%d}")
+    if not yozuv:
+        return ""
+    return (f"📅 {sana_uzbekcha(today)}\n\n"
+            f"🌟 {today:%d.%m} - {yozuv['nom'].strip()}\n"
+            f"{yozuv['izoh'].strip()}")
+
 
 SYSTEM_PROMPT = """Sen kompaniya xodimlari uchun Telegram guruhiga "Kun hikmati" postini yozasan. Faqat o'zbek tilida (lotin yozuvi) yoz.
 
@@ -87,12 +112,28 @@ def fetch_candidates(today):
 
 def main():
     dry_run = env("DRY_RUN", "0") == "1"
-    chat_id = env("HIKMAT_CHAT_ID")
-    thread_id = env("HIKMAT_THREAD_ID")
-    if not chat_id and not dry_run:
-        raise SystemExit("HIKMAT_CHAT_ID sozlanmagan (GitHub Variables).")
+    chat_id = env("HIKMAT_CHAT_ID", DEFAULT_CHAT_ID)
+    thread_id = env("HIKMAT_THREAD_ID", DEFAULT_THREAD_ID)
+    if env("SINOV_GURUH", "0") == "1":
+        chat_id, thread_id = env("SINOV_CHAT_ID", DEFAULT_SINOV_CHAT_ID), ""
 
     today = now_tashkent()
+    if env("SANA"):  # sinov uchun boshqa sana, masalan SANA=2026-12-25
+        from datetime import date
+        d = date.fromisoformat(env("SANA"))
+        today = today.replace(year=d.year, month=d.month, day=d.day)
+
+    post = royxatdan_post(today)
+    if post:
+        print(f"Ro'yxatdan olindi ({today:%d.%m}).\n---\n{post}\n---")
+        if dry_run:
+            print("SINOV REJIMI: Telegramga yuborilmadi.")
+            return
+        send_message(chat_id, thread_id, post)
+        print("Yuborildi.")
+        return
+
+    print("Ro'yxatda bugun uchun yozuv yo'q, Vikipediya va Gemini orqali tayyorlanadi.")
     candidates = fetch_candidates(today)
     listing = "\n".join(
         f"{c['n']}. [{c['kind']}] " + (f"{c['year']}: " if c['year'] else "") + c["text"]

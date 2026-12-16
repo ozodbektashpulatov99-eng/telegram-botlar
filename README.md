@@ -5,7 +5,7 @@ Server va pulsiz ishlaydi. Har kuni (Toshkent vaqti):
 | Vaqt | Nima |
 |---|---|
 | ~08:05 | Yo'l belgisi posti (rasm + ma'lumot) |
-| ~09:05 | Kun hikmati (sana + tarixda bugun) — guruh ID kiritilgach |
+| ~09:00 | Kun hikmati (sana + tarixda bugun) — 93-mavzuga |
 | ~10:05 | Kunlik qoida: xodimlar uchun 1 ta ichki qoida (AI siz, hujjatdagidek) |
 | ~20:05 | Yo'l belgisi posti (rasm + ma'lumot) |
 
@@ -59,3 +59,12 @@ Kun hikmati ham xuddi shunday sinaladi (guruh ID kiritilmagan bo'lsa ham, sinov 
 - Bir kunda ikkinchi marta yuborilmaydi (qo'lda "Run workflow" bosilsa ham). Majburan yuborish: "Bugun yuborilgan bo'lsa ham yana yuborish" katagi.
 - Sozlamalar (ixtiyoriy, GitHub Variables): `KUNLIK_CHAT_ID` (standart `-1002475433505`), `KUNLIK_THREAD_ID` (standart `679`), `BOT_USERNAME` (postga "Savolingiz bormi? @bot" qatorini qo'shadi).
 - Sinash: Actions -> Kunlik qoida -> Run workflow -> "Sinov" katagi belgilangan.
+
+
+## Kun hikmati
+
+- Har kuni ~09:00 da guruhning **93-mavzusiga** (t.me/c/2475433505/93) yuboriladi.
+- Matn `data/kun_tarixi.json` ro'yxatidan olinadi (hozir 15-dekabrdan 15-yanvargacha): "sana - nom" va izoh, AI siz. Yangi kunlar qo'shish uchun shu faylga `"OY-KUN": {"nom": ..., "izoh": ...}` yozuvini qo'shing.
+- Ro'yxatda bugun uchun yozuv bo'lmasa, bot Vikipediya va Gemini orqali post tayyorlaydi.
+- Sinash: Actions -> Kun hikmati -> Run workflow. "Sinov" katagi: faqat jurnalda ko'rsatadi. "Sinov guruhiga" katagi: bot sinov guruhiga yuboradi.
+- Sozlamalar (ixtiyoriy, GitHub Variables): `HIKMAT_CHAT_ID` (standart `-1002475433505`), `HIKMAT_THREAD_ID` (standart `93`), `SINOV_CHAT_ID` (standart `-1004476943709`).

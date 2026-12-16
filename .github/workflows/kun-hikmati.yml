@@ -2,12 +2,16 @@ name: Kun hikmati
 
 on:
   schedule:
-    # Toshkent vaqti = UTC+5. 04:05 UTC = 09:05.
-    - cron: "5 4 * * *"
+    # Toshkent vaqti = UTC+5. 04:00 UTC = 09:00.
+    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Sinov: Telegramga yubormasdan faqat matnni ko'rsatish"
+        type: boolean
+        default: false
+      sinov_guruh:
+        description: "Asosiy guruh o'rniga bot sinov guruhiga yuborish"
         type: boolean
         default: false
 
@@ -16,7 +20,6 @@ permissions:
 
 jobs:
   post:
-    if: ${{ vars.HIKMAT_CHAT_ID != '' || inputs.dry_run == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -33,4 +36,5 @@ jobs:
           HIKMAT_CHAT_ID: ${{ vars.HIKMAT_CHAT_ID }}
           HIKMAT_THREAD_ID: ${{ vars.HIKMAT_THREAD_ID }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          SINOV_GURUH: ${{ inputs.sinov_guruh && '1' || '0' }}
         run: python bot/kun_hikmati.py
