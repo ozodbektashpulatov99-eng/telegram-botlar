@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (GeminiError, HttpError, TelegramError, env, gemini_generate,  # noqa: E402
@@ -24,19 +25,46 @@ DEFAULT_THREAD_ID = "93"           # "Kun hikmati" mavzusi
 DEFAULT_SINOV_CHAT_ID = "-1004476943709"  # bot sinov guruhi
 
 
-def royxatdan_post(today):
-    """data/kun_tarixi.json da bugungi sana bo'lsa, tayyor post matnini qaytaradi."""
+def royxat_yuklash():
     try:
         with open(LIST_JSON, encoding="utf-8") as f:
-            royxat = json.load(f)
+            return json.load(f)
     except (OSError, ValueError):
-        return ""
-    yozuv = royxat.get(f"{today:%m-%d}")
-    if not yozuv:
-        return ""
-    return (f"📅 {sana_uzbekcha(today)}\n\n"
-            f"🌟 {today:%d.%m} - {yozuv['nom'].strip()}\n"
+        return {}
+
+
+def royxat_post_matni(day, yozuv):
+    return (f"📅 {sana_uzbekcha(day)}\n\n"
+            f"{day:%d.%m} - {yozuv['nom'].strip()}\n\n"
             f"{yozuv['izoh'].strip()}")
+
+
+def wiki_rasm(sarlavha):
+    """Ingliz Vikipediyasidagi maqolaning asosiy rasmi havolasi (bo'lmasa bo'sh qator)."""
+    if not sarlavha:
+        return ""
+    url = ("https://en.wikipedia.org/api/rest_v1/page/summary/"
+           + urllib.parse.quote(sarlavha.replace(" ", "_"), safe=""))
+    try:
+        _, _, raw = http_request(url, timeout=30, retries=1)
+        return pick_image(json.loads(raw))
+    except (HttpError, ValueError) as e:
+        print(f"Rasm topilmadi ({sarlavha}): {e}")
+        return ""
+
+
+def yubor(chat_id, thread_id, post, img):
+    """Rasm bo'lsa rasm bilan, bo'lmasa yoki xato bo'lsa oddiy matn bilan yuboradi."""
+    if img:
+        try:
+            _, ctype, body = http_request(img, timeout=45, retries=1)
+            if ctype.startswith("image/") and body and len(body) < 9_000_000:
+                send_photo(chat_id, thread_id, body, trim_caption(post), filename="hikmat.jpg", ctype=ctype)
+                return
+            print("Rasm mos kelmadi, matn rasmsiz yuboriladi.")
+        except (HttpError, TelegramError) as e:
+            print(f"Rasm bilan yuborib bo'lmadi ({e}), matn rasmsiz yuboriladi.")
+    send_message(chat_id, thread_id, post)
 
 
 SYSTEM_PROMPT = """Sen kompaniya xodimlari uchun Telegram guruhiga "Kun hikmati" postini yozasan. Faqat o'zbek tilida (lotin yozuvi) yoz.
@@ -123,13 +151,22 @@ def main():
         d = date.fromisoformat(env("SANA"))
         today = today.replace(year=d.year, month=d.month, day=d.day)
 
-    post = royxatdan_post(today)
-    if post:
-        print(f"Ro'yxatdan olindi ({today:%d.%m}).\n---\n{post}\n---")
+    royxat = royxat_yuklash()
+    if env("HAMMASI", "0") == "1":  # sinov: ro'yxatdagi barcha kunlar va rasmlarini ko'rsatish
+        for key, yozuv in sorted(royxat.items(), key=lambda kv: (kv[0] < "07", kv[0])):
+            img = wiki_rasm(yozuv.get("rasm", ""))
+            print(f"{key} | {yozuv.get('rasm', '')} | {img or 'RASM YOQ'}")
+        return
+
+    yozuv = royxat.get(f"{today:%m-%d}")
+    if yozuv:
+        post = royxat_post_matni(today, yozuv)
+        img = wiki_rasm(yozuv.get("rasm", ""))
+        print(f"Ro'yxatdan olindi ({today:%d.%m}).\nRasm: {img or 'yoq'}\n---\n{post}\n---")
         if dry_run:
             print("SINOV REJIMI: Telegramga yuborilmadi.")
             return
-        send_message(chat_id, thread_id, post)
+        yubor(chat_id, thread_id, post, img)
         print("Yuborildi.")
         return
 

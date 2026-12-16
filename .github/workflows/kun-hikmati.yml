@@ -10,6 +10,10 @@ on:
         description: "Sinov: Telegramga yubormasdan faqat matnni ko'rsatish"
         type: boolean
         default: false
+      hammasi:
+        description: "Sinov: ro'yxatdagi barcha kunlar rasmlarini ko'rsatish (hech narsa yuborilmaydi)"
+        type: boolean
+        default: false
       sinov_guruh:
         description: "Asosiy guruh o'rniga bot sinov guruhiga yuborish"
         type: boolean
@@ -37,4 +41,5 @@ jobs:
           HIKMAT_THREAD_ID: ${{ vars.HIKMAT_THREAD_ID }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           SINOV_GURUH: ${{ inputs.sinov_guruh && '1' || '0' }}
+          HAMMASI: ${{ inputs.hammasi && '1' || '0' }}
         run: python bot/kun_hikmati.py
